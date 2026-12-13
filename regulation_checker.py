@@ -122,6 +122,7 @@ def check_regulations(item_info):
         "missing_info": [],
         "matched_rule_ids": [],
         "matched_product_types": [],
+        "matched_rules": [],
     }
 
     # 1. 檢查輸入格式
@@ -208,6 +209,16 @@ def check_regulations(item_info):
             if not isinstance(product_keywords, list):
                 continue
 
+            # 排除詞守衛：如葡萄乾/水果乾不應命中鮮果實禁止、
+            # orange juice 不應命中鮮果；排除詞出現在名稱即跳過此分類
+            exclude_keywords = product_info.get("exclude_keywords", [])
+            if isinstance(exclude_keywords, list) and any(
+                isinstance(keyword, str)
+                and _contains_term(name_text, keyword.strip().casefold())
+                for keyword in exclude_keywords
+            ):
+                continue
+
             if any(
                 isinstance(keyword, str)
                 and _keyword_matches(keyword, name_text, expanded_name)
@@ -215,7 +226,11 @@ def check_regulations(item_info):
             ):
                 matched_product_types.append({
                     "id": product_id,
-                    "name": product_info.get("name")
+                    "name": product_info.get("name"),
+                    "rule_id": rule.get("id"),
+                    "action": product_info.get("action"),
+                    "summary": product_info.get("summary"),
+                    "limits": product_info.get("limits"),
                 })
 
                 # 商品分類命中時，也將所屬法規規則加入結果
@@ -280,4 +295,17 @@ def check_regulations(item_info):
             "未找到可用的相關規則，不代表允許入境。"
         )
     result["matched_product_types"] = matched_product_types
-    return result
+    # 命中規則明細（summary/限量/罰鍰/申報），供 UI 顯示細分結果；
+    # 既有欄位不變，量化評估仍用 matched_rule_ids
+    result["matched_rules"] = [
+        {
+            "id": rule.get("id"),
+            "category": rule.get("category"),
+            "summary": rule.get("summary"),
+            "limits": rule.get("limits"),
+            "penalty": rule.get("penalty"),
+            "declaration": rule.get("declaration"),
+            "notes": rule.get("notes"),
+        }
+        for rule in matched_rules
+    ]
