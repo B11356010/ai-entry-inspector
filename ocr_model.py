@@ -2,11 +2,21 @@
 ocr_model.py
 標籤文字辨識（OCR）模組
 
-使用 EasyOCR 辨識商品標籤、包裝上的文字（繁體中文 + 英文），
-供後續 regulation_checker.py 比對入境規定使用。
+固定模型與門檻（回應期中意見：明定 OCR 模型名稱與參數，
+量化評估時以此為準，不隨意更換）：
+    OCR_ENGINE       = "EasyOCR"（easyocr.Reader，偵測 + 辨識一體）
+    OCR_LANGUAGES    = ["ch_tra", "en"]（繁體中文 + 英文；
+                       EasyOCR 規定 ch_tra 只能與 en 搭配）
+    DEFAULT_MIN_SCORE = 0.3（信心分數門檻，低於此值視為雜訊丟棄；
+                       recognize_text(min_score=...) 可覆寫做門檻實驗）
+    MAX_IMAGE_SIDE   = 1600（圖片最長邊上限像素，超過先等比例縮小）
+
+辨識商品標籤、包裝上的文字，供後續 regulation_checker.py
+比對入境規定使用（中英文關鍵字皆可比對）。
 
 主要函式：
-    recognize_text(image)  -> (results, annotated_image)
+    recognize_text(image, min_score=DEFAULT_MIN_SCORE)
+        -> (results, annotated_image)
     get_full_text(results) -> str
 """
 
@@ -15,6 +25,9 @@ import warnings
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
+
+# 固定 OCR 引擎名稱（報告 / 量化評估引用時以此為準）
+OCR_ENGINE = "EasyOCR"
 
 # EasyOCR 規定：繁體中文 ch_tra 只能與英文 en 搭配
 OCR_LANGUAGES = ["ch_tra", "en"]
@@ -78,6 +91,8 @@ def recognize_text(image, min_score=DEFAULT_MIN_SCORE):
 
     if not isinstance(image, Image.Image):
         raise TypeError("image 必須是 PIL Image 物件")
+    if not 0.0 <= float(min_score) <= 1.0:
+        raise ValueError(f"min_score 必須在 0~1 之間，收到 {min_score}")
 
     # 保留原圖，並統一使用 RGB 格式
     annotated_image = image.convert("RGB").copy()
