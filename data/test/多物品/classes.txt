@@ -1,0 +1,128 @@
+alcohol
+apple
+backpack
+ball
+banana
+beef jerky
+beetroot
+bell pepper
+belt
+blackberry
+blueberry
+book
+bottle
+bowl
+brush
+butter
+cabbage
+cable
+calculator
+camera
+camera lens
+can
+candle
+canned meat
+carrot
+cauliflower
+celery
+cell phone
+cheese
+chilli pepper
+cigarettes
+clothes
+coffee
+coin
+container
+cookies
+corn
+cosmetics
+crackers
+cucumber
+cup
+dip
+dressing
+dried squid
+drill
+drink
+earphones
+eggplant
+eraser
+fitness band
+folder
+garlic
+ginger
+glasses
+glasses case
+granola bar
+grapes
+handbag
+hat
+instant noodles
+jalapeno
+jewelry
+juice
+ketchup
+kiwi
+lemon
+lettuce
+lid
+lighter
+macaroni
+mango
+marker
+mayo
+medicine
+memory card
+milk
+mug
+mustard
+notebook
+nuts
+olive
+onion
+orange
+pasta
+pastry
+pear
+peas
+pen
+pencil
+pepper
+perfume
+pickle
+pineapple
+plant
+pomegranate
+popcorn
+potato
+pouch
+power bank
+pudding
+pump bottle
+radish
+raisins
+sauce
+sausage
+scarf
+scissors
+seeds
+shoes
+shrimp salad
+snack
+soap
+spinach
+sponge
+suitcase
+sunglasses
+sweet potato
+tablet
+tape
+tomato
+toothbrush
+toy
+umbrella
+wallet
+watch
+water bottle
+watermelon
+wipes

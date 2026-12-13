@@ -1,0 +1,144 @@
+image,source,label_en,category,x1,y1,x2,y2,cx,cy,w,h,class_id
+images/photo1.jpg,photo,Facial cleanser,non_food,0.18,0,0.935,0.405,0.5575,0.2025,0.755,0.405,0
+images/photo1.jpg,photo,Pain relief spray,non_food,0.185,0.185,0.55,0.925,0.3675,0.555,0.365,0.74,1
+images/photo1.jpg,photo,Lactic acid bacteria tablets,non_food,0.54,0.455,0.94,0.805,0.74,0.63,0.4,0.35,2
+images/photo2.jpg,photo,Pepper salt seasoning,processed,0.005,0.14,0.38,0.555,0.1925,0.3475,0.375,0.415,3
+images/photo2.jpg,photo,Original potato chips,processed,0.2,0.16,0.98,0.785,0.59,0.4725,0.78,0.625,4
+images/photo2.jpg,photo,Vanilla wafer,processed,0.09,0.635,0.58,0.87,0.335,0.7525,0.49,0.235,5
+images/photo3.jpg,photo,Almond hand wash,non_food,0.045,0.145,0.455,0.675,0.25,0.41,0.41,0.53,6
+images/photo3.jpg,photo,Sugar-free energy drink,processed,0.265,0,1,0.44,0.6325,0.22,0.735,0.44,7
+images/photo3.jpg,photo,Cilantro tortilla chips,processed,0.19,0.36,0.96,1,0.575,0.68,0.77,0.64,8
+images/photo4.jpg,photo,Brown sugar eight treasure congee,processed,0.155,0,0.55,0.53,0.3525,0.265,0.395,0.53,9
+images/photo4.jpg,photo,Instant milk tea packet,processed,0.17,0.495,0.57,0.96,0.37,0.7275,0.4,0.465,10
+images/photo4.jpg,photo,Hazelnut chocolates,processed,0.535,0.285,0.96,0.875,0.7475,0.58,0.425,0.59,11
+images/photo5.jpg,photo,Spicy gluten strips,processed,0.225,0.12,0.945,0.59,0.585,0.355,0.72,0.47,15
+images/photo5.jpg,photo,Strawberry chocolate sticks,processed,0.05,0.435,0.545,0.865,0.2975,0.65,0.495,0.43,16
+images/photo5.jpg,photo,Biscuit sticks,processed,0.515,0.445,0.91,0.78,0.7125,0.6125,0.395,0.335,17
+images/photo5.jpg,photo,Wrapped biscuit snack,processed,0.5,0.765,0.77,0.875,0.635,0.82,0.27,0.11,18
+images/photo6.jpg,photo,Makeup primer,non_food,0.33,0.225,0.7,0.34,0.515,0.2825,0.37,0.115,12
+images/photo6.jpg,photo,Sunscreen SPF50,non_food,0.07,0.33,0.6,0.88,0.335,0.605,0.53,0.55,13
+images/photo6.jpg,photo,Dish soap,non_food,0.595,0.33,0.87,0.85,0.7325,0.59,0.275,0.52,14
+images/photo7.jpg,photo,Hair mascara,non_food,0.19,0.25,0.78,0.4,0.485,0.325,0.59,0.15,19
+images/photo7.jpg,photo,Stain remover,non_food,0.1,0.38,0.425,0.575,0.2625,0.4775,0.325,0.195,20
+images/photo7.jpg,photo,Tinted lip balm,non_food,0.435,0.365,0.55,0.635,0.4925,0.5,0.115,0.27,21
+images/photo7.jpg,photo,Translucent setting powder,non_food,0.53,0.405,0.84,0.635,0.685,0.52,0.31,0.23,22
+images/photo7.jpg,photo,Lip balm,non_food,0.26,0.565,0.56,0.855,0.41,0.71,0.3,0.29,23
+images/xiaobo_1.jpg,xiaobo,Banana,plant,0.076596,0.145283,0.490006,0.501719,0.283301,0.323501,0.41341,0.356436,21
+images/xiaobo_1.jpg,xiaobo,Passport_Cover,non_food,0.475151,0.008318,0.868758,0.229434,0.671955,0.118876,0.393607,0.221116,16
+images/xiaobo_1.jpg,xiaobo,Globe_Keychain,non_food,0.57417,0.186536,0.77964,0.31855,0.676905,0.252543,0.205469,0.132014,18
+images/xiaobo_1.jpg,xiaobo,Thermos_Lid,non_food,0.638546,0.306999,0.856378,0.458814,0.747462,0.382906,0.217831,0.151815,12
+images/xiaobo_1.jpg,xiaobo,Thermos,non_food,0.77964,0.178287,1,0.363104,0.88982,0.270696,0.22036,0.184817,11
+images/xiaobo_1.jpg,xiaobo,Mug,non_food,0.299405,0.297096,0.675669,0.490167,0.487537,0.393632,0.376264,0.193071,22
+images/xiaobo_1.jpg,xiaobo,Sandwich,processed,0.601403,0.467065,0.98758,0.701389,0.794492,0.584227,0.386177,0.234324,17
+images/xiaobo_1.jpg,xiaobo,Map,non_food,0,0.434061,0.70785,0.86971,0.353925,0.651885,0.70785,0.435649,13
+images/xiaobo_1.jpg,xiaobo,Camera,non_food,0.121153,0.627132,0.784591,0.939012,0.452872,0.783072,0.663438,0.31188,9
+images/xiaobo_2.jpg,xiaobo,Hat,non_food,0.161098,0.132011,0.55251,0.346533,0.356804,0.239272,0.391412,0.214523,10
+images/xiaobo_2.jpg,xiaobo,Camera,non_food,0.077566,0.250822,0.459431,0.485146,0.268498,0.367984,0.381865,0.234324,9
+images/xiaobo_2.jpg,xiaobo,Pouch,non_food,0.547737,0.127061,0.877099,0.346533,0.712418,0.236797,0.329362,0.219472,4
+images/xiaobo_2.jpg,xiaobo,Scarf,non_food,0.647978,0.339933,0.874714,0.427391,0.761346,0.383662,0.226736,0.087457,0
+images/xiaobo_2.jpg,xiaobo,Handkerchief,non_food,0.669459,0.488446,0.88903,0.557762,0.779244,0.523104,0.219571,0.069316,1
+images/xiaobo_2.jpg,xiaobo,Towel,non_food,0.743443,0.570957,0.984501,0.853133,0.863972,0.712045,0.241058,0.282177,6
+images/xiaobo_2.jpg,xiaobo,Sunglasses,non_food,0.457045,0.559405,0.643205,0.620461,0.550125,0.589933,0.18616,0.061056,3
+images/xiaobo_2.jpg,xiaobo,Clothing,non_food,0.466591,0.336633,0.650366,0.564353,0.558479,0.450493,0.183775,0.227721,8
+images/xiaobo_2.jpg,xiaobo,Swimsuit,non_food,0.113364,0.612212,0.772081,0.879537,0.442723,0.745874,0.658717,0.267325,2
+images/xiaobo_2.jpg,xiaobo,Shawl,non_food,0.571605,0.166666,0.860391,0.268975,0.715998,0.21782,0.288786,0.102309,5
+images/xiaobo_2.jpg,xiaobo,Underwear,non_food,0.557286,0.244222,0.705258,0.331681,0.631272,0.287952,0.147972,0.087459,44
+images/xiaobo_2.jpg,xiaobo,Underwear,non_food,0.683778,0.257425,0.855618,0.323429,0.769698,0.290427,0.17184,0.066005,44
+images/xiaobo_2.jpg,xiaobo,Pants,non_food,0.134845,0.33003,0.457045,0.653464,0.295945,0.491747,0.3222,0.323434,7
+images/xiaobo_2.jpg,xiaobo,Scarf,non_food,0.662297,0.42244,0.893806,0.496698,0.778052,0.459569,0.231509,0.074257,0
+images/xiaobo_3.jpg,xiaobo,Wallet,non_food,0.489909,0.353328,0.593426,0.49078,0.541667,0.422054,0.103517,0.137452,14
+images/xiaobo_3.jpg,xiaobo,Protein_Bar,processed,0.40395,0.334904,0.4557,0.629904,0.429825,0.482404,0.05175,0.295,30
+images/xiaobo_3.jpg,xiaobo,Protein_Bar,processed,0.445176,0.349984,0.497809,0.64164,0.471492,0.495812,0.052633,0.291656,30
+images/xiaobo_3.jpg,xiaobo,Hair_Tie,non_food,0.326758,0.284617,0.399558,0.467309,0.363158,0.375963,0.0728,0.182691,37
+images/xiaobo_3.jpg,xiaobo,Hair_Tie,non_food,0.367108,0.264506,0.435526,0.35836,0.401317,0.311433,0.068417,0.093854,37
+images/xiaobo_3.jpg,xiaobo,Folding_Knife,non_food,0.581141,0.145493,0.624124,0.341608,0.602633,0.243551,0.042983,0.196115,43
+images/xiaobo_3.jpg,xiaobo,Electronic_Device,non_food,0.416224,0.125382,0.4557,0.261146,0.435962,0.193264,0.039475,0.135764,42
+images/xiaobo_3.jpg,xiaobo,Phone_Stand,non_food,0.522366,0.140462,0.546933,0.292994,0.53465,0.216728,0.024567,0.152532,41
+images/xiaobo_3.jpg,xiaobo,Card_Holder,non_food,0.457458,0.133759,0.522366,0.311433,0.489912,0.222596,0.064908,0.177675,40
+images/xiaobo_3.jpg,xiaobo,Drawstring_Bag,non_food,0.567108,0.100239,0.6364,0.334905,0.601754,0.217572,0.069292,0.234666,39
+images/xiaobo_3.jpg,xiaobo,Drawstring_Bag,non_food,0.718858,0.103582,0.847808,0.363391,0.783333,0.233487,0.12895,0.259809,39
+images/xiaobo_3.jpg,xiaobo,Drawstring_Bag,non_food,0.679383,0.401943,0.986417,0.988535,0.8329,0.695239,0.307033,0.586592,39
+images/xiaobo_3.jpg,xiaobo,Lip_Balm,non_food,0.751316,0.150525,0.778508,0.309761,0.764912,0.230143,0.027192,0.159236,38
+images/xiaobo_3.jpg,xiaobo,Lip_Balm,non_food,0.774125,0.140462,0.798683,0.30976,0.786404,0.225111,0.024558,0.169299,38
+images/xiaobo_3.jpg,xiaobo,Makeup_Bag,non_food,0.202192,0.515923,0.414475,0.832723,0.308333,0.674323,0.212283,0.316799,36
+images/xiaobo_3.jpg,xiaobo,Cosmetic_Product,non_food,0.225875,0.559507,0.35395,0.653375,0.289912,0.606441,0.128075,0.093869,35
+images/xiaobo_3.jpg,xiaobo,Cosmetic_Product,non_food,0.343425,0.537706,0.407459,0.727117,0.375442,0.632412,0.064033,0.189411,35
+images/xiaobo_3.jpg,xiaobo,Cosmetic_Product,non_food,0.241667,0.65672,0.339033,0.777404,0.29035,0.717062,0.097367,0.120685,35
+images/xiaobo_3.jpg,xiaobo,Cosmetic_Product,non_food,0.222367,0.643313,0.301317,0.737182,0.261842,0.690247,0.07895,0.093869,35
+images/xiaobo_3.jpg,xiaobo,Dental_Floss,non_food,0.257458,0.153869,0.324126,0.277915,0.290792,0.215892,0.066667,0.124045,34
+images/xiaobo_3.jpg,xiaobo,Medicine_Bottle,non_food,0.642542,0.125382,0.677634,0.274554,0.660088,0.199968,0.035092,0.149172,33
+images/xiaobo_3.jpg,xiaobo,Medicine_Bottle,non_food,0.675875,0.125382,0.717983,0.272882,0.696929,0.199132,0.042108,0.1475,33
+images/xiaobo_3.jpg,xiaobo,Travel_Pillow,non_food,0.104825,0.120382,0.232892,0.386864,0.168858,0.253623,0.128067,0.266481,29
+images/xiaobo_3.jpg,xiaobo,Flight_Socks,non_food,0.427633,0.651687,0.581166,0.837754,0.5044,0.744721,0.153533,0.186067,28
+images/xiaobo_3.jpg,xiaobo,Compression_Bag,non_food,0.765333,0.577946,0.965333,0.991958,0.865333,0.784952,0.2,0.414013,27
+images/xiaobo_3.jpg,xiaobo,Book,non_food,0.7943,0.66008,0.923242,0.95508,0.858771,0.80758,0.128942,0.295,26
+images/xiaobo_3.jpg,xiaobo,Zipper_Pouch,non_food,0.406575,0.567356,0.593425,0.884682,0.5,0.726019,0.18685,0.317325,25
+images/xiaobo_3.jpg,xiaobo,Passport,non_food,0.096742,0.49613,0.194525,0.740764,0.145633,0.618447,0.097783,0.244634,24
+images/xiaobo_3.jpg,xiaobo,Clear_Folder,non_food,0.593717,0.397898,0.811459,0.94688,0.702588,0.672389,0.217742,0.548981,23
+images/xiaobo_3.jpg,xiaobo,Charger,non_food,0.634041,0.492276,0.793333,0.973837,0.713687,0.733057,0.159292,0.481561,19
+images/xiaobo_3.jpg,xiaobo,Passport_Cover,non_food,0.083633,0.384411,0.225775,0.810112,0.154704,0.597261,0.142142,0.425701,16
+images/xiaobo_3.jpg,xiaobo,Cosmetic_Product,non_food,0.327583,0.170604,0.383033,0.274618,0.355308,0.222611,0.05545,0.104013,35
+images/xiaobo_3.jpg,xiaobo,Handbag,non_food,0.229809,0.277898,0.331617,0.524443,0.280713,0.40117,0.101808,0.246545,32
+images/huixin_001.jpg,huixin_ai_generated,leafy_greens,plant,0.169199,0.02302,0.780387,0.432781,0.474793,0.227901,0.611188,0.409761,0
+images/huixin_001.jpg,huixin_ai_generated,mung_bean_bag,seeds_nuts,0.324585,0.38674,0.566299,0.72744,0.445442,0.55709,0.241713,0.3407,1
+images/huixin_001.jpg,huixin_ai_generated,seed_packet,seeds_nuts,0.234806,0.699815,0.38674,0.943831,0.310773,0.821823,0.151934,0.244015,2
+images/huixin_001.jpg,huixin_ai_generated,tomato,plant,0.65953,0.386741,0.904696,0.662984,0.782113,0.524862,0.245166,0.276243,3
+images/huixin_001.jpg,huixin_ai_generated,eggplant,plant,0.61464,0.630755,0.991021,0.994475,0.802831,0.812615,0.376381,0.36372,4
+images/huixin_002.jpg,huixin_ai_generated,broccoli,plant,0.12431,0.156538,0.400553,0.478822,0.262431,0.31768,0.276243,0.322284,5
+images/huixin_002.jpg,huixin_ai_generated,carrot,plant,0.296961,0.276243,0.656077,0.534071,0.476519,0.405157,0.359116,0.257827,6
+images/huixin_002.jpg,huixin_ai_generated,milk,processed,0.752762,0.036833,0.918508,0.44199,0.835635,0.239411,0.165746,0.405157,7
+images/huixin_002.jpg,huixin_ai_generated,yogurt,processed,0.662984,0.38674,0.856354,0.709024,0.759669,0.547882,0.19337,0.322284,8
+images/huixin_002.jpg,huixin_ai_generated,strawberry,plant,0.082873,0.570902,0.428177,0.930018,0.255525,0.75046,0.345304,0.359116,9
+images/huixin_002.jpg,huixin_ai_generated,grape,plant,0.469613,0.644567,0.801105,0.939226,0.635359,0.791897,0.331492,0.294659,10
+images/huixin_002.jpg,huixin_ai_generated,cracker_pack,processed,0.835635,0.460405,0.994475,0.745856,0.915055,0.603131,0.15884,0.285451,11
+images/huixin_003.jpg,huixin_ai_generated,apple,plant,0.096686,0.359116,0.386741,0.570902,0.241713,0.465009,0.290055,0.211786,12
+images/huixin_003.jpg,huixin_ai_generated,banana,plant,0,0.460405,0.372928,0.976059,0.186464,0.718232,0.372928,0.515654,13
+images/huixin_003.jpg,huixin_ai_generated,lettuce,plant,0.310774,0.220995,0.690608,0.616943,0.500691,0.418969,0.379834,0.395948,14
+images/huixin_003.jpg,huixin_ai_generated,orange,plant,0.35221,0.478821,0.607735,0.72744,0.479972,0.603131,0.255525,0.248619,15
+images/huixin_003.jpg,huixin_ai_generated,carrot,plant,0.587016,0.515654,0.883977,0.856354,0.735497,0.686004,0.296961,0.3407,6
+images/huixin_003.jpg,huixin_ai_generated,milk,processed,0.759669,0.156538,0.949585,0.644567,0.854627,0.400552,0.189917,0.488029,7
+images/huixin_003.jpg,huixin_ai_generated,yogurt,processed,0.842541,0.598527,0.994475,0.764273,0.918508,0.6814,0.151934,0.165746,8
+images/huixin_004.jpg,huixin_ai_generated,cabbage,plant,0.366023,0.165746,0.628453,0.561694,0.497238,0.36372,0.262431,0.395948,16
+images/huixin_004.jpg,huixin_ai_generated,tomato,plant,0.082874,0.395948,0.366023,0.699815,0.224448,0.547882,0.283149,0.303867,3
+images/huixin_004.jpg,huixin_ai_generated,cucumber,plant,0.524863,0.423573,0.814917,0.699816,0.66989,0.561694,0.290055,0.276243,17
+images/huixin_004.jpg,huixin_ai_generated,mango,plant,0.38674,0.736649,0.614641,0.966851,0.500691,0.85175,0.227901,0.230203,18
+images/huixin_004.jpg,huixin_ai_generated,milk,processed,0.766574,0.110497,0.915056,0.561694,0.840815,0.336096,0.148481,0.451197,7
+images/huixin_004.jpg,huixin_ai_generated,chips_bag,processed,0.811464,0.322284,1,0.6814,0.905732,0.501842,0.188536,0.359116,19
+images/huixin_004.jpg,huixin_ai_generated,cheese,processed,0.773481,0.672192,0.999999,1,0.88674,0.836096,0.226519,0.327808,20
+images/huixin_005.jpg,huixin_ai_generated,pear,plant,0.421271,0.331491,0.593923,0.644567,0.507597,0.488029,0.172652,0.313076,21
+images/huixin_005.jpg,huixin_ai_generated,cookie_bag,processed,0.538674,0.23941,0.759668,0.515653,0.649171,0.377532,0.220994,0.276243,22
+images/huixin_005.jpg,huixin_ai_generated,supplement,non_food,0.745856,0.267035,0.918508,0.598527,0.832182,0.432781,0.172652,0.331492,23
+images/huixin_005.jpg,huixin_ai_generated,apple,plant,0.642265,0.515653,0.801105,0.755065,0.721685,0.635359,0.15884,0.239411,12
+images/huixin_005.jpg,huixin_ai_generated,cash,non_food,0.441988,0.699816,0.690607,0.92081,0.566298,0.810313,0.248619,0.220994,24
+images/huixin_006.jpg,huixin_ai_generated,grape,plant,0.096686,0.48803,0.379834,0.856354,0.23826,0.672192,0.283149,0.368324,10
+images/huixin_006.jpg,huixin_ai_generated,peanut_snack,seeds_nuts,0.345304,0.368324,0.524862,0.662983,0.435083,0.515654,0.179558,0.294659,25
+images/huixin_006.jpg,huixin_ai_generated,cookie_pack,processed,0.448895,0.368324,0.649171,0.662983,0.549033,0.515654,0.200276,0.294659,26
+images/huixin_006.jpg,huixin_ai_generated,cup_soup,processed,0.625,0.322284,0.808011,0.607735,0.716506,0.465009,0.183011,0.285451,27
+images/huixin_006.jpg,huixin_ai_generated,cup_noodle,processed,0.759668,0.340699,0.925414,0.635358,0.842541,0.488029,0.165746,0.294659,28
+images/huixin_006.jpg,huixin_ai_generated,chips_bag,processed,0.877072,0.322284,1,0.616942,0.938536,0.469613,0.122928,0.294659,19
+images/huixin_006.jpg,huixin_ai_generated,orange,plant,0.462707,0.709024,0.642265,0.92081,0.552486,0.814917,0.179558,0.211786,15
+images/huixin_006.jpg,huixin_ai_generated,supplement,non_food,0.607735,0.635359,0.752763,0.957643,0.680249,0.796501,0.145028,0.322284,23
+images/huixin_007.jpg,huixin_ai_generated,meat_jerky,meat_seafood,0.041436,0.414365,0.214088,0.755065,0.127762,0.584715,0.172652,0.3407,29
+images/huixin_007.jpg,huixin_ai_generated,banana,plant,0.31768,0.395948,0.517956,0.764272,0.417818,0.58011,0.200276,0.368324,13
+images/huixin_007.jpg,huixin_ai_generated,dairy_drink,processed,0.511049,0.53407,0.621547,0.847146,0.566298,0.690608,0.110497,0.313076,30
+images/huixin_007.jpg,huixin_ai_generated,supplement,non_food,0.614641,0.598526,0.718232,0.856353,0.666436,0.72744,0.103591,0.257827,23
+images/huixin_007.jpg,huixin_ai_generated,cup_noodle,processed,0.745857,0.386741,0.980664,0.791898,0.86326,0.589319,0.234807,0.405157,28
+images/huixin_008.jpg,huixin_ai_generated,e_cigarette,non_food,0.290056,0.303867,0.414365,0.672191,0.35221,0.488029,0.124309,0.368324,31
+images/huixin_008.jpg,huixin_ai_generated,vape_pod,non_food,0.42127,0.432781,0.552485,0.635359,0.486878,0.53407,0.131215,0.202578,32
+images/huixin_008.jpg,huixin_ai_generated,vitamin_bottle,non_food,0.559392,0.128914,0.718232,0.405157,0.638812,0.267035,0.15884,0.276243,33
+images/huixin_008.jpg,huixin_ai_generated,pill_blister,non_food,0.745857,0.230202,0.973757,0.497237,0.859807,0.36372,0.227901,0.267035,34
+images/huixin_008.jpg,huixin_ai_generated,cash,non_food,0.504144,0.497238,1,1,0.752072,0.748619,0.495856,0.502762,24
+images/huixin_009.jpg,huixin_ai_generated,rice_bag,seeds_nuts,0,0.331492,0.248619,0.865562,0.124309,0.598527,0.248619,0.53407,35
+images/huixin_009.jpg,huixin_ai_generated,corn,plant,0.310773,0.101289,0.821823,0.488029,0.566298,0.294659,0.51105,0.38674,36
+images/huixin_009.jpg,huixin_ai_generated,banana,plant,0.821824,0.313076,1,0.699816,0.910912,0.506446,0.178177,0.38674,13
+images/huixin_009.jpg,huixin_ai_generated,cookie_plate,processed,0.745856,0.598526,1,0.902394,0.872928,0.75046,0.254144,0.303867,37
+images/huixin_009.jpg,huixin_ai_generated,seed_bags,seeds_nuts,0.248619,0.515654,0.759669,0.865562,0.504144,0.690608,0.51105,0.349908,38
+images/huixin_010.jpg,huixin_ai_generated,medicine_box,non_food,0.082873,0.368324,0.38674,0.63536,0.234807,0.501842,0.303867,0.267035,39
+images/huixin_010.jpg,huixin_ai_generated,pill_blister,non_food,0.269337,0.395948,0.469613,0.699815,0.369475,0.547882,0.200276,0.303867,34
+images/huixin_010.jpg,huixin_ai_generated,blue_box,unknown,0.424723,0.423573,0.61464,0.699816,0.519682,0.561694,0.189917,0.276243,40
+images/huixin_010.jpg,huixin_ai_generated,pill_blister,non_food,0.642265,0.441988,0.780387,0.709024,0.711326,0.575506,0.138122,0.267035,34
+images/huixin_010.jpg,huixin_ai_generated,vitamin_bottle,non_food,0.379834,0.119706,0.54558,0.405157,0.462707,0.262431,0.165746,0.285451,33
+images/huixin_010.jpg,huixin_ai_generated,e_cigarette,non_food,0.669889,0.257827,0.801104,0.524862,0.735497,0.391344,0.131215,0.267035,31
+images/huixin_010.jpg,huixin_ai_generated,chocolate_bag,processed,0.814917,0.211786,1,0.58011,0.907459,0.395948,0.185083,0.368324,41
+images/huixin_010.jpg,huixin_ai_generated,chocolate_piece,processed,0.849447,0.515654,0.959944,0.662984,0.904696,0.589319,0.110497,0.14733,42
+images/huixin_010.jpg,huixin_ai_generated,cash,non_food,0.048343,0.644567,0.435083,0.994475,0.241713,0.819521,0.38674,0.349908,24

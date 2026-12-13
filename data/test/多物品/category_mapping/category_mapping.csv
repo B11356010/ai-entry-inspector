@@ -1,0 +1,110 @@
+source,label_en,category,box_count
+huixin_ai_generated,apple,plant,2
+huixin_ai_generated,banana,plant,3
+huixin_ai_generated,blue_box,unknown,1
+huixin_ai_generated,broccoli,plant,1
+huixin_ai_generated,cabbage,plant,1
+huixin_ai_generated,carrot,plant,2
+huixin_ai_generated,cash,non_food,3
+huixin_ai_generated,cheese,processed,1
+huixin_ai_generated,chips_bag,processed,2
+huixin_ai_generated,chocolate_bag,processed,1
+huixin_ai_generated,chocolate_piece,processed,1
+huixin_ai_generated,cookie_bag,processed,1
+huixin_ai_generated,cookie_pack,processed,1
+huixin_ai_generated,cookie_plate,processed,1
+huixin_ai_generated,corn,plant,1
+huixin_ai_generated,cracker_pack,processed,1
+huixin_ai_generated,cucumber,plant,1
+huixin_ai_generated,cup_noodle,processed,2
+huixin_ai_generated,cup_soup,processed,1
+huixin_ai_generated,dairy_drink,processed,1
+huixin_ai_generated,e_cigarette,non_food,2
+huixin_ai_generated,eggplant,plant,1
+huixin_ai_generated,grape,plant,2
+huixin_ai_generated,leafy_greens,plant,1
+huixin_ai_generated,lettuce,plant,1
+huixin_ai_generated,mango,plant,1
+huixin_ai_generated,meat_jerky,meat_seafood,1
+huixin_ai_generated,medicine_box,non_food,1
+huixin_ai_generated,milk,processed,3
+huixin_ai_generated,mung_bean_bag,seeds_nuts,1
+huixin_ai_generated,orange,plant,2
+huixin_ai_generated,peanut_snack,seeds_nuts,1
+huixin_ai_generated,pear,plant,1
+huixin_ai_generated,pill_blister,non_food,3
+huixin_ai_generated,rice_bag,seeds_nuts,1
+huixin_ai_generated,seed_bags,seeds_nuts,1
+huixin_ai_generated,seed_packet,seeds_nuts,1
+huixin_ai_generated,strawberry,plant,1
+huixin_ai_generated,supplement,non_food,3
+huixin_ai_generated,tomato,plant,2
+huixin_ai_generated,vape_pod,non_food,1
+huixin_ai_generated,vitamin_bottle,non_food,2
+huixin_ai_generated,yogurt,processed,2
+photo,Almond hand wash,non_food,1
+photo,Biscuit sticks,processed,1
+photo,Brown sugar eight treasure congee,processed,1
+photo,Cilantro tortilla chips,processed,1
+photo,Dish soap,non_food,1
+photo,Facial cleanser,non_food,1
+photo,Hair mascara,non_food,1
+photo,Hazelnut chocolates,processed,1
+photo,Instant milk tea packet,processed,1
+photo,Lactic acid bacteria tablets,non_food,1
+photo,Lip balm,non_food,1
+photo,Makeup primer,non_food,1
+photo,Original potato chips,processed,1
+photo,Pain relief spray,non_food,1
+photo,Pepper salt seasoning,processed,1
+photo,Spicy gluten strips,processed,1
+photo,Stain remover,non_food,1
+photo,Strawberry chocolate sticks,processed,1
+photo,Sugar-free energy drink,processed,1
+photo,Sunscreen SPF50,non_food,1
+photo,Tinted lip balm,non_food,1
+photo,Translucent setting powder,non_food,1
+photo,Vanilla wafer,processed,1
+photo,Wrapped biscuit snack,processed,1
+xiaobo,Banana,plant,1
+xiaobo,Book,non_food,1
+xiaobo,Camera,non_food,2
+xiaobo,Card_Holder,non_food,1
+xiaobo,Charger,non_food,1
+xiaobo,Clear_Folder,non_food,1
+xiaobo,Clothing,non_food,1
+xiaobo,Compression_Bag,non_food,1
+xiaobo,Cosmetic_Product,non_food,5
+xiaobo,Dental_Floss,non_food,1
+xiaobo,Drawstring_Bag,non_food,3
+xiaobo,Electronic_Device,non_food,1
+xiaobo,Flight_Socks,non_food,1
+xiaobo,Folding_Knife,non_food,1
+xiaobo,Globe_Keychain,non_food,1
+xiaobo,Hair_Tie,non_food,2
+xiaobo,Handbag,non_food,1
+xiaobo,Handkerchief,non_food,1
+xiaobo,Hat,non_food,1
+xiaobo,Lip_Balm,non_food,2
+xiaobo,Makeup_Bag,non_food,1
+xiaobo,Map,non_food,1
+xiaobo,Medicine_Bottle,non_food,2
+xiaobo,Mug,non_food,1
+xiaobo,Pants,non_food,1
+xiaobo,Passport,non_food,1
+xiaobo,Passport_Cover,non_food,2
+xiaobo,Phone_Stand,non_food,1
+xiaobo,Pouch,non_food,1
+xiaobo,Protein_Bar,processed,2
+xiaobo,Sandwich,processed,1
+xiaobo,Scarf,non_food,2
+xiaobo,Shawl,non_food,1
+xiaobo,Sunglasses,non_food,1
+xiaobo,Swimsuit,non_food,1
+xiaobo,Thermos,non_food,1
+xiaobo,Thermos_Lid,non_food,1
+xiaobo,Towel,non_food,1
+xiaobo,Travel_Pillow,non_food,1
+xiaobo,Underwear,non_food,2
+xiaobo,Wallet,non_food,1
+xiaobo,Zipper_Pouch,non_food,1

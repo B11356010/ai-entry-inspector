@@ -1,0 +1,21 @@
+image,source,orig_file,orig_size,boxes,classes,md5
+photo1,photo,photo1.jpg,1108x1477,3,24,c63e12664525c08022946b0581625250
+photo2,photo,photo2.jpg,1108x1477,3,24,26677aaeb23332880b802923a44858d1
+photo3,photo,photo3.jpg,1108x1477,3,24,354d813f1ee4769d09cc66a4eae9954b
+photo4,photo,photo4.jpg,1477x1108,3,24,c6369475a0a08bbd98d8c72852dc5a73
+photo5,photo,photo5.jpg,1108x1477,4,24,92815b16497ecad5ce4840652307a8f8
+photo6,photo,photo6.jpg,1108x1477,3,24,ae680a7e16592171608ec0ef1bed1278
+photo7,photo,photo7.jpg,1108x1477,5,24,9ee7b9d40ff2d60fc010ca3b92c54cb2
+xiaobo_1,xiaobo,xiaobo_pexels-n-voitkevich-7235527.jpg,3191x4787,9,45,c2e9c16dcb15ffa82aac905365dc7e1a
+xiaobo_2,xiaobo,xiaobo_pexels-timur-weber-9186049.jpg,3195x4621,14,45,7deb19935dbd61b421613d866d4a7421
+xiaobo_3,xiaobo,xiaobo_rectangle_large_type_2_0a7f5803bc757d9b59ee54fe620f7cd6 (1).webp,1200x628,33,45,2d3abcfe7816e901fe53cb42bede7502
+huixin_001,huixin_ai_generated,001.png,1152x864,5,43,1b11574f5ca4ac844b76e623eb584b8d
+huixin_002,huixin_ai_generated,002.png,1152x864,7,43,fba515d21d45b847819dfb59a0efeadd
+huixin_003,huixin_ai_generated,003.png,1152x864,7,43,886bd83d509c44d6da65dc57fc48fc65
+huixin_004,huixin_ai_generated,004.png,1152x864,7,43,2b59c792260a3f4e724af694493039d8
+huixin_005,huixin_ai_generated,005.png,1152x864,5,43,4269969c7e4f17f753afe0e9b1a44234
+huixin_006,huixin_ai_generated,006.png,1152x864,8,43,cb440162515f7bb01308daa4a845b441
+huixin_007,huixin_ai_generated,007.png,1152x864,5,43,fd4452689acf8cd2431d5006ae3d45af
+huixin_008,huixin_ai_generated,008.png,1152x864,5,43,351b4c5a56e34deedd856c88d847d97a
+huixin_009,huixin_ai_generated,009.png,1152x864,5,43,7bc846c96ba709c9ef57a258ef07b7ed
+huixin_010,huixin_ai_generated,010.png,1152x864,9,43,bbc8cdbfd7cc01e3de10b8e5d53d2982
