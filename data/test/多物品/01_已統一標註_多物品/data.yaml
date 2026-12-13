@@ -1,0 +1,49 @@
+path: .
+train: images
+val: images
+test: images
+nc: 43
+names:
+  0: leafy_greens
+  1: mung_bean_bag
+  2: seed_packet
+  3: tomato
+  4: eggplant
+  5: broccoli
+  6: carrot
+  7: milk
+  8: yogurt
+  9: strawberry
+  10: grape
+  11: cracker_pack
+  12: apple
+  13: banana
+  14: lettuce
+  15: orange
+  16: cabbage
+  17: cucumber
+  18: mango
+  19: chips_bag
+  20: cheese
+  21: pear
+  22: cookie_bag
+  23: supplement
+  24: cash
+  25: peanut_snack
+  26: cookie_pack
+  27: cup_soup
+  28: cup_noodle
+  29: meat_jerky
+  30: dairy_drink
+  31: e_cigarette
+  32: vape_pod
+  33: vitamin_bottle
+  34: pill_blister
+  35: rice_bag
+  36: corn
+  37: cookie_plate
+  38: seed_bags
+  39: medicine_box
+  40: blue_box
+  41: chocolate_bag
+  42: chocolate_piece
