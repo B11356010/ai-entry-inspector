@@ -1,0 +1,1045 @@
+{
+  "inputs": {
+    "predictions": [
+      "predictions_thr0.15.json",
+      "predictions_thr0.25.json",
+      "predictions_thr0.35.json"
+    ],
+    "ocr": "ocr_predictions_real.csv",
+    "ground_truth": "ground_truth_real.csv",
+    "n_images_total": 165,
+    "n_AE": 113,
+    "n_AE_food": 143
+  },
+  "definitions": {
+    "image_level": "top1/top3 = 依 score 前 1/3 個偵測框分類（含 unknown）是否等於 GT 組別分類；any = 任一偵測框分類命中。圖片級只量分類、不量框位置。",
+    "box_level": "A-E 框級分類 F1：IoU>=門檻且分類相同算 TP，貪婪配對，邏輯同 rescore_predictions。"
+  },
+  "image_level": {
+    "0.15": {
+      "AE": {
+        "n_images": 113,
+        "top1_hits": 63,
+        "top1_accuracy": 0.5575,
+        "top3_hits": 86,
+        "top3_accuracy": 0.7611,
+        "any_hits": 95,
+        "any_accuracy": 0.8407,
+        "per_category": {
+          "plant": {
+            "n": 20,
+            "top1_hits": 5,
+            "top1_accuracy": 0.25,
+            "top3_hits": 7,
+            "top3_accuracy": 0.35,
+            "any_hits": 7,
+            "any_accuracy": 0.35
+          },
+          "meat_seafood": {
+            "n": 33,
+            "top1_hits": 22,
+            "top1_accuracy": 0.6667,
+            "top3_hits": 28,
+            "top3_accuracy": 0.8485,
+            "any_hits": 32,
+            "any_accuracy": 0.9697
+          },
+          "seeds_nuts": {
+            "n": 20,
+            "top1_hits": 14,
+            "top1_accuracy": 0.7,
+            "top3_hits": 19,
+            "top3_accuracy": 0.95,
+            "any_hits": 19,
+            "any_accuracy": 0.95
+          },
+          "processed": {
+            "n": 20,
+            "top1_hits": 7,
+            "top1_accuracy": 0.35,
+            "top3_hits": 12,
+            "top3_accuracy": 0.6,
+            "any_hits": 17,
+            "any_accuracy": 0.85
+          },
+          "non_food": {
+            "n": 20,
+            "top1_hits": 15,
+            "top1_accuracy": 0.75,
+            "top3_hits": 20,
+            "top3_accuracy": 1.0,
+            "any_hits": 20,
+            "any_accuracy": 1.0
+          }
+        }
+      },
+      "AE_food": {
+        "n_images": 143,
+        "top1_hits": 77,
+        "top1_accuracy": 0.5385,
+        "top3_hits": 115,
+        "top3_accuracy": 0.8042,
+        "any_hits": 124,
+        "any_accuracy": 0.8671,
+        "per_category": {
+          "plant": {
+            "n": 20,
+            "top1_hits": 5,
+            "top1_accuracy": 0.25,
+            "top3_hits": 7,
+            "top3_accuracy": 0.35,
+            "any_hits": 7,
+            "any_accuracy": 0.35
+          },
+          "meat_seafood": {
+            "n": 63,
+            "top1_hits": 36,
+            "top1_accuracy": 0.5714,
+            "top3_hits": 57,
+            "top3_accuracy": 0.9048,
+            "any_hits": 61,
+            "any_accuracy": 0.9683
+          },
+          "seeds_nuts": {
+            "n": 20,
+            "top1_hits": 14,
+            "top1_accuracy": 0.7,
+            "top3_hits": 19,
+            "top3_accuracy": 0.95,
+            "any_hits": 19,
+            "any_accuracy": 0.95
+          },
+          "processed": {
+            "n": 20,
+            "top1_hits": 7,
+            "top1_accuracy": 0.35,
+            "top3_hits": 12,
+            "top3_accuracy": 0.6,
+            "any_hits": 17,
+            "any_accuracy": 0.85
+          },
+          "non_food": {
+            "n": 20,
+            "top1_hits": 15,
+            "top1_accuracy": 0.75,
+            "top3_hits": 20,
+            "top3_accuracy": 1.0,
+            "any_hits": 20,
+            "any_accuracy": 1.0
+          }
+        }
+      }
+    },
+    "0.25": {
+      "AE": {
+        "n_images": 113,
+        "top1_hits": 62,
+        "top1_accuracy": 0.5487,
+        "top3_hits": 79,
+        "top3_accuracy": 0.6991,
+        "any_hits": 83,
+        "any_accuracy": 0.7345,
+        "per_category": {
+          "plant": {
+            "n": 20,
+            "top1_hits": 5,
+            "top1_accuracy": 0.25,
+            "top3_hits": 5,
+            "top3_accuracy": 0.25,
+            "any_hits": 5,
+            "any_accuracy": 0.25
+          },
+          "meat_seafood": {
+            "n": 33,
+            "top1_hits": 21,
+            "top1_accuracy": 0.6364,
+            "top3_hits": 25,
+            "top3_accuracy": 0.7576,
+            "any_hits": 27,
+            "any_accuracy": 0.8182
+          },
+          "seeds_nuts": {
+            "n": 20,
+            "top1_hits": 14,
+            "top1_accuracy": 0.7,
+            "top3_hits": 19,
+            "top3_accuracy": 0.95,
+            "any_hits": 19,
+            "any_accuracy": 0.95
+          },
+          "processed": {
+            "n": 20,
+            "top1_hits": 7,
+            "top1_accuracy": 0.35,
+            "top3_hits": 10,
+            "top3_accuracy": 0.5,
+            "any_hits": 12,
+            "any_accuracy": 0.6
+          },
+          "non_food": {
+            "n": 20,
+            "top1_hits": 15,
+            "top1_accuracy": 0.75,
+            "top3_hits": 20,
+            "top3_accuracy": 1.0,
+            "any_hits": 20,
+            "any_accuracy": 1.0
+          }
+        }
+      },
+      "AE_food": {
+        "n_images": 143,
+        "top1_hits": 76,
+        "top1_accuracy": 0.5315,
+        "top3_hits": 105,
+        "top3_accuracy": 0.7343,
+        "any_hits": 109,
+        "any_accuracy": 0.7622,
+        "per_category": {
+          "plant": {
+            "n": 20,
+            "top1_hits": 5,
+            "top1_accuracy": 0.25,
+            "top3_hits": 5,
+            "top3_accuracy": 0.25,
+            "any_hits": 5,
+            "any_accuracy": 0.25
+          },
+          "meat_seafood": {
+            "n": 63,
+            "top1_hits": 35,
+            "top1_accuracy": 0.5556,
+            "top3_hits": 51,
+            "top3_accuracy": 0.8095,
+            "any_hits": 53,
+            "any_accuracy": 0.8413
+          },
+          "seeds_nuts": {
+            "n": 20,
+            "top1_hits": 14,
+            "top1_accuracy": 0.7,
+            "top3_hits": 19,
+            "top3_accuracy": 0.95,
+            "any_hits": 19,
+            "any_accuracy": 0.95
+          },
+          "processed": {
+            "n": 20,
+            "top1_hits": 7,
+            "top1_accuracy": 0.35,
+            "top3_hits": 10,
+            "top3_accuracy": 0.5,
+            "any_hits": 12,
+            "any_accuracy": 0.6
+          },
+          "non_food": {
+            "n": 20,
+            "top1_hits": 15,
+            "top1_accuracy": 0.75,
+            "top3_hits": 20,
+            "top3_accuracy": 1.0,
+            "any_hits": 20,
+            "any_accuracy": 1.0
+          }
+        }
+      }
+    },
+    "0.35": {
+      "AE": {
+        "n_images": 113,
+        "top1_hits": 46,
+        "top1_accuracy": 0.4071,
+        "top3_hits": 54,
+        "top3_accuracy": 0.4779,
+        "any_hits": 55,
+        "any_accuracy": 0.4867,
+        "per_category": {
+          "plant": {
+            "n": 20,
+            "top1_hits": 3,
+            "top1_accuracy": 0.15,
+            "top3_hits": 3,
+            "top3_accuracy": 0.15,
+            "any_hits": 3,
+            "any_accuracy": 0.15
+          },
+          "meat_seafood": {
+            "n": 33,
+            "top1_hits": 13,
+            "top1_accuracy": 0.3939,
+            "top3_hits": 15,
+            "top3_accuracy": 0.4545,
+            "any_hits": 15,
+            "any_accuracy": 0.4545
+          },
+          "seeds_nuts": {
+            "n": 20,
+            "top1_hits": 12,
+            "top1_accuracy": 0.6,
+            "top3_hits": 13,
+            "top3_accuracy": 0.65,
+            "any_hits": 13,
+            "any_accuracy": 0.65
+          },
+          "processed": {
+            "n": 20,
+            "top1_hits": 5,
+            "top1_accuracy": 0.25,
+            "top3_hits": 8,
+            "top3_accuracy": 0.4,
+            "any_hits": 9,
+            "any_accuracy": 0.45
+          },
+          "non_food": {
+            "n": 20,
+            "top1_hits": 13,
+            "top1_accuracy": 0.65,
+            "top3_hits": 15,
+            "top3_accuracy": 0.75,
+            "any_hits": 15,
+            "any_accuracy": 0.75
+          }
+        }
+      },
+      "AE_food": {
+        "n_images": 143,
+        "top1_hits": 55,
+        "top1_accuracy": 0.3846,
+        "top3_hits": 68,
+        "top3_accuracy": 0.4755,
+        "any_hits": 69,
+        "any_accuracy": 0.4825,
+        "per_category": {
+          "plant": {
+            "n": 20,
+            "top1_hits": 3,
+            "top1_accuracy": 0.15,
+            "top3_hits": 3,
+            "top3_accuracy": 0.15,
+            "any_hits": 3,
+            "any_accuracy": 0.15
+          },
+          "meat_seafood": {
+            "n": 63,
+            "top1_hits": 22,
+            "top1_accuracy": 0.3492,
+            "top3_hits": 29,
+            "top3_accuracy": 0.4603,
+            "any_hits": 29,
+            "any_accuracy": 0.4603
+          },
+          "seeds_nuts": {
+            "n": 20,
+            "top1_hits": 12,
+            "top1_accuracy": 0.6,
+            "top3_hits": 13,
+            "top3_accuracy": 0.65,
+            "any_hits": 13,
+            "any_accuracy": 0.65
+          },
+          "processed": {
+            "n": 20,
+            "top1_hits": 5,
+            "top1_accuracy": 0.25,
+            "top3_hits": 8,
+            "top3_accuracy": 0.4,
+            "any_hits": 9,
+            "any_accuracy": 0.45
+          },
+          "non_food": {
+            "n": 20,
+            "top1_hits": 13,
+            "top1_accuracy": 0.65,
+            "top3_hits": 15,
+            "top3_accuracy": 0.75,
+            "any_hits": 15,
+            "any_accuracy": 0.75
+          }
+        }
+      }
+    }
+  },
+  "label_stats": {
+    "0.15": {
+      "n_images": 165,
+      "n_detections": 1530,
+      "detections_per_image": 9.27,
+      "mean_seconds": 4.201,
+      "unknown_label_detections": 251,
+      "unknown_category_detections": 562,
+      "medicine_bottle_detections": 151,
+      "top_labels": [
+        [
+          "unknown",
+          251
+        ],
+        [
+          "medicine bottle",
+          151
+        ],
+        [
+          "vegetable",
+          53
+        ],
+        [
+          "smoked salmon",
+          41
+        ],
+        [
+          "cookies",
+          39
+        ],
+        [
+          "apple",
+          37
+        ],
+        [
+          "sausage",
+          34
+        ],
+        [
+          "dried fruit",
+          31
+        ]
+      ],
+      "top_detector_labels": [
+        [
+          "medicine bottle vitamin bottle",
+          78
+        ],
+        [
+          "cookies",
+          44
+        ],
+        [
+          "apple",
+          41
+        ],
+        [
+          "charger",
+          40
+        ],
+        [
+          "wet wipes",
+          36
+        ]
+      ],
+      "empty_detector_label": 512,
+      "vlm_retained_detector_label": 305,
+      "vlm_retained_rate": 0.2996,
+      "vlm_note": "detector_label 為偵測器原始（常為多詞串接）標籤，label 為 VLM 改標後結果；保留率低表示 VLM 幾乎每框都改標。"
+    },
+    "0.25": {
+      "n_images": 165,
+      "n_detections": 675,
+      "detections_per_image": 4.09,
+      "mean_seconds": 3.297,
+      "unknown_label_detections": 0,
+      "unknown_category_detections": 56,
+      "medicine_bottle_detections": 119,
+      "top_labels": [
+        [
+          "medicine bottle",
+          119
+        ],
+        [
+          "vegetable",
+          41
+        ],
+        [
+          "smoked salmon",
+          33
+        ],
+        [
+          "dried fruit",
+          25
+        ],
+        [
+          "cookies",
+          24
+        ],
+        [
+          "sausage",
+          23
+        ],
+        [
+          "apple",
+          23
+        ],
+        [
+          "sunflower seeds",
+          23
+        ]
+      ],
+      "top_detector_labels": [
+        [
+          "medicine bottle vitamin bottle",
+          67
+        ],
+        [
+          "medicine bottle vitamin bottle bottle",
+          36
+        ],
+        [
+          "cookies",
+          28
+        ],
+        [
+          "charger",
+          25
+        ],
+        [
+          "apple",
+          24
+        ],
+        [
+          "smoked salmon",
+          22
+        ]
+      ],
+      "empty_detector_label": 0,
+      "vlm_retained_detector_label": 128,
+      "vlm_retained_rate": 0.1896,
+      "vlm_note": "detector_label 為偵測器原始（常為多詞串接）標籤，label 為 VLM 改標後結果；保留率低表示 VLM 幾乎每框都改標。"
+    },
+    "0.35": {
+      "n_images": 165,
+      "n_detections": 231,
+      "detections_per_image": 1.4,
+      "mean_seconds": 1.071,
+      "unknown_label_detections": 0,
+      "unknown_category_detections": 17,
+      "medicine_bottle_detections": 68,
+      "top_labels": [
+        [
+          "medicine bottle",
+          68
+        ],
+        [
+          "smoked salmon",
+          13
+        ],
+        [
+          "sausage",
+          11
+        ],
+        [
+          "cookies",
+          10
+        ],
+        [
+          "vegetable",
+          9
+        ],
+        [
+          "apple",
+          9
+        ],
+        [
+          "fruit",
+          8
+        ],
+        [
+          "nuts",
+          6
+        ]
+      ],
+      "top_detector_labels": [
+        [
+          "medicine bottle vitamin bottle",
+          41
+        ],
+        [
+          "medicine bottle vitamin bottle bottle",
+          25
+        ],
+        [
+          "fruit",
+          9
+        ],
+        [
+          "cookies",
+          9
+        ],
+        [
+          "pork jerky smoked salmon",
+          9
+        ],
+        [
+          "apple",
+          9
+        ]
+      ],
+      "empty_detector_label": 0,
+      "vlm_retained_detector_label": 26,
+      "vlm_retained_rate": 0.1126,
+      "vlm_note": "detector_label 為偵測器原始（常為多詞串接）標籤，label 為 VLM 改標後結果；保留率低表示 VLM 幾乎每框都改標。"
+    }
+  },
+  "food_and_E": {
+    "0.15": {
+      "food_exact_hits": 13,
+      "food_n": 30,
+      "food_meat_category_hits": 29,
+      "E_false_alarm_images": 18,
+      "E_n": 20
+    },
+    "0.25": {
+      "food_exact_hits": 10,
+      "food_n": 30,
+      "food_meat_category_hits": 26,
+      "E_false_alarm_images": 15,
+      "E_n": 20
+    },
+    "0.35": {
+      "food_exact_hits": 7,
+      "food_n": 30,
+      "food_meat_category_hits": 14,
+      "E_false_alarm_images": 6,
+      "E_n": 20
+    }
+  },
+  "score_sweep_box_f1_AE": {
+    "0.35": {
+      "tp": 18,
+      "fp": 109,
+      "fn": 96,
+      "precision": 0.1417,
+      "recall": 0.1579,
+      "f1": 0.1494
+    },
+    "0.40": {
+      "tp": 13,
+      "fp": 48,
+      "fn": 101,
+      "precision": 0.2131,
+      "recall": 0.114,
+      "f1": 0.1486
+    },
+    "0.45": {
+      "tp": 12,
+      "fp": 14,
+      "fn": 102,
+      "precision": 0.4615,
+      "recall": 0.1053,
+      "f1": 0.1714
+    }
+  },
+  "topk_box_f1_AE": {
+    "0.15": {
+      "1": {
+        "tp": 19,
+        "fp": 88,
+        "fn": 95,
+        "precision": 0.1776,
+        "recall": 0.1667,
+        "f1": 0.1719
+      },
+      "2": {
+        "tp": 22,
+        "fp": 183,
+        "fn": 92,
+        "precision": 0.1073,
+        "recall": 0.193,
+        "f1": 0.1379
+      },
+      "3": {
+        "tp": 24,
+        "fp": 274,
+        "fn": 90,
+        "precision": 0.0805,
+        "recall": 0.2105,
+        "f1": 0.1165
+      },
+      "5": {
+        "tp": 27,
+        "fp": 434,
+        "fn": 87,
+        "precision": 0.0586,
+        "recall": 0.2368,
+        "f1": 0.0939
+      },
+      "all": {
+        "tp": 30,
+        "fp": 866,
+        "fn": 84,
+        "precision": 0.0335,
+        "recall": 0.2632,
+        "f1": 0.0594
+      }
+    },
+    "0.25": {
+      "1": {
+        "tp": 19,
+        "fp": 79,
+        "fn": 95,
+        "precision": 0.1939,
+        "recall": 0.1667,
+        "f1": 0.1792
+      },
+      "2": {
+        "tp": 20,
+        "fp": 155,
+        "fn": 94,
+        "precision": 0.1143,
+        "recall": 0.1754,
+        "f1": 0.1384
+      },
+      "3": {
+        "tp": 22,
+        "fp": 212,
+        "fn": 92,
+        "precision": 0.094,
+        "recall": 0.193,
+        "f1": 0.1264
+      },
+      "5": {
+        "tp": 22,
+        "fp": 286,
+        "fn": 92,
+        "precision": 0.0714,
+        "recall": 0.193,
+        "f1": 0.1043
+      },
+      "all": {
+        "tp": 22,
+        "fp": 355,
+        "fn": 92,
+        "precision": 0.0584,
+        "recall": 0.193,
+        "f1": 0.0896
+      }
+    },
+    "0.35": {
+      "1": {
+        "tp": 16,
+        "fp": 56,
+        "fn": 98,
+        "precision": 0.2222,
+        "recall": 0.1404,
+        "f1": 0.172
+      },
+      "2": {
+        "tp": 17,
+        "fp": 87,
+        "fn": 97,
+        "precision": 0.1635,
+        "recall": 0.1491,
+        "f1": 0.156
+      },
+      "3": {
+        "tp": 18,
+        "fp": 99,
+        "fn": 96,
+        "precision": 0.1538,
+        "recall": 0.1579,
+        "f1": 0.1558
+      },
+      "5": {
+        "tp": 18,
+        "fp": 108,
+        "fn": 96,
+        "precision": 0.1429,
+        "recall": 0.1579,
+        "f1": 0.15
+      },
+      "all": {
+        "tp": 18,
+        "fp": 109,
+        "fn": 96,
+        "precision": 0.1417,
+        "recall": 0.1579,
+        "f1": 0.1494
+      }
+    }
+  },
+  "iou_sensitivity_box_f1_AE_thr0.35": {
+    "0.1": {
+      "tp": 42,
+      "fp": 85,
+      "fn": 72,
+      "precision": 0.3307,
+      "recall": 0.3684,
+      "f1": 0.3485
+    },
+    "0.3": {
+      "tp": 26,
+      "fp": 101,
+      "fn": 88,
+      "precision": 0.2047,
+      "recall": 0.2281,
+      "f1": 0.2158
+    },
+    "0.5": {
+      "tp": 18,
+      "fp": 109,
+      "fn": 96,
+      "precision": 0.1417,
+      "recall": 0.1579,
+      "f1": 0.1494
+    }
+  },
+  "postprocess_simulation_box_f1_AE": {
+    "thr0.35_baseline": {
+      "tp": 18,
+      "fp": 109,
+      "fn": 96,
+      "precision": 0.1417,
+      "recall": 0.1579,
+      "f1": 0.1494
+    },
+    "thr0.35_drop_unknown": {
+      "tp": 18,
+      "fp": 108,
+      "fn": 96,
+      "precision": 0.1429,
+      "recall": 0.1579,
+      "f1": 0.15
+    },
+    "thr0.35_drop_medicine_bottle": {
+      "tp": 4,
+      "fp": 86,
+      "fn": 110,
+      "precision": 0.0444,
+      "recall": 0.0351,
+      "f1": 0.0392
+    },
+    "thr0.15_cap5_per_image": {
+      "tp": 27,
+      "fp": 434,
+      "fn": 87,
+      "precision": 0.0586,
+      "recall": 0.2368,
+      "f1": 0.0939
+    },
+    "thr0.15_cap1_per_image": {
+      "tp": 19,
+      "fp": 88,
+      "fn": 95,
+      "precision": 0.1776,
+      "recall": 0.1667,
+      "f1": 0.1719
+    }
+  },
+  "postprocess_note": "後處理模擬在同一測試集快取上計算，僅作 v2 設計依據；drop medicine bottle 會連帶刪掉 E 組 non_food 的 TP，故 v2 採門控而非直接刪除。正式成績須以 v2 全量重跑為準。",
+  "ocr_keyword_classification": {
+    "source": "vlm_classifier.classify_from_ocr_text",
+    "source_note": "使用 v2 vlm_classifier.classify_from_ocr_text。",
+    "n_images": 143,
+    "hits": 30,
+    "accuracy": 0.2098,
+    "covered": 33,
+    "coverage": 0.2308,
+    "accuracy_when_covered": 0.9091,
+    "per_category": {
+      "plant": {
+        "n": 20,
+        "hits": 0,
+        "accuracy": 0.0,
+        "covered": 0,
+        "coverage": 0.0
+      },
+      "meat_seafood": {
+        "n": 63,
+        "hits": 14,
+        "accuracy": 0.2222,
+        "covered": 14,
+        "coverage": 0.2222
+      },
+      "seeds_nuts": {
+        "n": 20,
+        "hits": 7,
+        "accuracy": 0.35,
+        "covered": 7,
+        "coverage": 0.35
+      },
+      "processed": {
+        "n": 20,
+        "hits": 8,
+        "accuracy": 0.4,
+        "covered": 11,
+        "coverage": 0.55
+      },
+      "non_food": {
+        "n": 20,
+        "hits": 1,
+        "accuracy": 0.05,
+        "covered": 1,
+        "coverage": 0.05
+      }
+    },
+    "confusion_gt_x_pred": {
+      "plant": {
+        "plant": 0,
+        "meat_seafood": 0,
+        "seeds_nuts": 0,
+        "processed": 0,
+        "non_food": 0,
+        "unknown": 20
+      },
+      "meat_seafood": {
+        "plant": 0,
+        "meat_seafood": 14,
+        "seeds_nuts": 0,
+        "processed": 0,
+        "non_food": 0,
+        "unknown": 49
+      },
+      "seeds_nuts": {
+        "plant": 0,
+        "meat_seafood": 0,
+        "seeds_nuts": 7,
+        "processed": 0,
+        "non_food": 0,
+        "unknown": 13
+      },
+      "processed": {
+        "plant": 2,
+        "meat_seafood": 0,
+        "seeds_nuts": 1,
+        "processed": 8,
+        "non_food": 0,
+        "unknown": 9
+      },
+      "non_food": {
+        "plant": 0,
+        "meat_seafood": 0,
+        "seeds_nuts": 0,
+        "processed": 0,
+        "non_food": 1,
+        "unknown": 19
+      }
+    },
+    "food_ham_sausage": {
+      "ham": {
+        "n": 15,
+        "item_keyword_hits": 0,
+        "category_hits": 0
+      },
+      "sausage": {
+        "n": 15,
+        "item_keyword_hits": 3,
+        "category_hits": 5
+      }
+    },
+    "note": "OCR 單獨分類：無文字圖片（尤其 A 蔬果）必然 unknown 計錯；accuracy 須與 coverage 一起看，不可只報 covered 子集。"
+  },
+  "ocr_keyword_classification_generic_reference": {
+    "n_images": 143,
+    "hits": 35,
+    "accuracy": 0.2448,
+    "covered": 40,
+    "coverage": 0.2797,
+    "accuracy_when_covered": 0.875,
+    "per_category": {
+      "plant": {
+        "n": 20,
+        "hits": 0,
+        "accuracy": 0.0,
+        "covered": 0,
+        "coverage": 0.0
+      },
+      "meat_seafood": {
+        "n": 63,
+        "hits": 14,
+        "accuracy": 0.2222,
+        "covered": 14,
+        "coverage": 0.2222
+      },
+      "seeds_nuts": {
+        "n": 20,
+        "hits": 11,
+        "accuracy": 0.55,
+        "covered": 11,
+        "coverage": 0.55
+      },
+      "processed": {
+        "n": 20,
+        "hits": 6,
+        "accuracy": 0.3,
+        "covered": 11,
+        "coverage": 0.55
+      },
+      "non_food": {
+        "n": 20,
+        "hits": 4,
+        "accuracy": 0.2,
+        "covered": 4,
+        "coverage": 0.2
+      }
+    },
+    "confusion_gt_x_pred": {
+      "plant": {
+        "plant": 0,
+        "meat_seafood": 0,
+        "seeds_nuts": 0,
+        "processed": 0,
+        "non_food": 0,
+        "unknown": 20
+      },
+      "meat_seafood": {
+        "plant": 0,
+        "meat_seafood": 14,
+        "seeds_nuts": 0,
+        "processed": 0,
+        "non_food": 0,
+        "unknown": 49
+      },
+      "seeds_nuts": {
+        "plant": 0,
+        "meat_seafood": 0,
+        "seeds_nuts": 11,
+        "processed": 0,
+        "non_food": 0,
+        "unknown": 9
+      },
+      "processed": {
+        "plant": 3,
+        "meat_seafood": 0,
+        "seeds_nuts": 2,
+        "processed": 6,
+        "non_food": 0,
+        "unknown": 9
+      },
+      "non_food": {
+        "plant": 0,
+        "meat_seafood": 0,
+        "seeds_nuts": 0,
+        "processed": 0,
+        "non_food": 4,
+        "unknown": 16
+      }
+    },
+    "food_ham_sausage": {
+      "ham": {
+        "n": 15,
+        "item_keyword_hits": 0,
+        "category_hits": 0
+      },
+      "sausage": {
+        "n": 15,
+        "item_keyword_hits": 3,
+        "category_hits": 5
+      }
+    },
+    "note": "OCR 單獨分類：無文字圖片（尤其 A 蔬果）必然 unknown 計錯；accuracy 須與 coverage 一起看，不可只報 covered 子集。"
+  },
+  "checks_vs_known": {
+    "AE_thr0_15_top1": {
+      "expected": "63/113=0.5575",
+      "got": "63/113=0.5575"
+    },
+    "AE_thr0_15_top3": {
+      "expected": "86/113=0.7611",
+      "got": "86/113=0.7611"
+    },
+    "AE_thr0_15_any": {
+      "expected": "95/113=0.8407",
+      "got": "95/113=0.8407"
+    },
+    "box_f1_thr0_35": {
+      "expected": 0.1494,
+      "got": 0.1494
+    }
+  }
+}

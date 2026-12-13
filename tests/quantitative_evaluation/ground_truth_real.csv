@@ -1,0 +1,375 @@
+image,group,label_zh,label_en,x1,y1,x2,y2
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV001.jpg,A_plant,蘋果,apple,0,0.02,1,0.97
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV002.jpg,A_plant,蘋果,apple,0.06,0,0.94,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV003.jpg,A_plant,香蕉,banana,0,0.23,1,0.77
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV004.jpg,A_plant,香蕉,banana,0,0.17,1,0.83
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV005.jpg,A_plant,柳橙,orange,0,0.01,1,0.99
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV006.jpg,A_plant,柳橙,orange,0,0.05,1,0.94
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV007.jpg,A_plant,奇異果,kiwi,0.09,0,0.89,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV008.jpg,A_plant,奇異果,kiwi,0.03,0,0.97,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV009.jpg,A_plant,梨子,pear,0.18,0,0.82,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV010.jpg,A_plant,梨子,pear,0.08,0,0.92,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV011.jpg,A_plant,胡蘿蔔,carrot,0.35,0,0.65,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV012.jpg,A_plant,胡蘿蔔,carrot,0.32,0,0.69,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV013.jpg,A_plant,小黃瓜,cucumber,0,0.22,1,0.79
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV014.jpg,A_plant,小黃瓜,cucumber,0,0.37,1,0.64
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV015.jpg,A_plant,茄子,eggplant,0.21,0,0.78,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV016.jpg,A_plant,茄子,eggplant,0.36,0,0.64,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV017.jpg,A_plant,洋蔥,onion,0.03,0,0.97,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV018.jpg,A_plant,洋蔥,onion,0,0.03,1,0.96
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV019.jpg,A_plant,甜椒,bell pepper,0.09,0,0.91,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV020.jpg,A_plant,甜椒,bell pepper,0,0.03,1,0.97
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/切片培根_CP Sliced Bacon.jpg,B_meat_seafood,加工豬肉,processed pork,0.028571,0.065217,0.960715,0.934783
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/切片熟燻香腸_Holmes Smokehouse Sliced Smoked Sausage.jpg,B_meat_seafood,加工混合肉（豬肉與牛肉）,processed mixed meat,0.135715,0.082608,0.853571,0.917392
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/加泰隆尼亞式鮪魚罐頭_Saupiquet Thon à la Catalane.jpg,B_meat_seafood,加工魚肉,processed fish,0.003572,0.069565,0.996428,0.969565
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/原味夏季香腸_Old Wisconsin Original Summer Sausage.jpg,B_meat_seafood,加工混合肉（豬肉與牛肉）,processed mixed meat,0,0.4,1,0.6
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/原味牛肉乾_Original Beef Jerky.jpg,B_meat_seafood,加工牛肉,processed beef,0.149999,0.460869,0.582143,0.97826
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/原味牛肉乾_Original Beef Jerky.jpg,B_meat_seafood,加工牛肉,processed beef,0.503571,0.286957,0.925001,0.808696
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/原味野生鮭魚罐頭_Saumon sauvage au naturel.jpg,B_meat_seafood,加工魚肉,processed fish,0,0.006667,1,1.0
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/原汁鮪魚片_Thunfisch Filet im eigenen Saft.jpg,B_meat_seafood,加工魚肉,processed fish,0,0,1,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/山毛櫸木煙燻蘇格蘭鮭魚_Saumon fumé d'Ecosse.jpg,B_meat_seafood,加工魚肉,processed fish,0,0,1,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/林肯郡風味素香腸_Cauldron Lincolnshire Sausages.jpg,B_meat_seafood,素香腸,vegetarian sausage,0,0,1,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/橄欖油鯖魚片_ASDA Mackerel Fillets in Olive Oil.jpg,B_meat_seafood,加工魚肉,processed fish,0.256522,0,0.917392,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/橡木與山毛櫸木煙燻鮭魚片_Smoked Salmon Slices Oak & Beech Wood Smoked.jpg,B_meat_seafood,加工魚肉,processed fish,1e-06,0.006667,0.983334,0.806667
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/檸檬巴西里熱燻鮭魚_2 Lemon & parsley hot smoked salmon fillets.jpg,B_meat_seafood,加工魚肉,processed fish,0,0,1,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/水煮長鰭鮪魚袋_StarKist Albacore White Tuna in Water.jpg,B_meat_seafood,加工魚肉,processed fish,0.178261,0.046428,0.834783,0.949999
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/沙丁魚罐頭_Rica Sardines.jpg,B_meat_seafood,加工魚肉,processed fish,0,0.007142,1,0.999999
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/法式乾香腸_Saucisson Sec.jpg,B_meat_seafood,加工豬肉,processed pork,1e-06,0,0.867857,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/淡橡木煙燻蘇格蘭鮭魚_SCOTTISH MILD OAK SMOKED SALMON.jpg,B_meat_seafood,加工魚肉,processed fish,0,0,1,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/清真去骨去皮雞胸肉_Halal Boneless Skinless Chicken Breast.jpg,B_meat_seafood,生鮮雞肉,raw chicken,0.035714,0.082609,0.939285,0.939131
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/減鹽煙燻鮭魚_Salmón ahumado reducido en sal.jpg,B_meat_seafood,加工魚肉,processed fish,0.2,0.04,0.794444,0.973333
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/火雞香腸條_Simms Snack Sticks Turkey Sausage.jpg,B_meat_seafood,加工火雞肉,processed turkey,0,0,1,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/煙燻鮭魚_Saumon fumé.jpg,B_meat_seafood,加工魚肉,processed fish,0,0,1,0.94
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/煙燻鮭魚四片_Saumon fumé d'Ecosse 4 tranches.jpg,B_meat_seafood,加工魚肉,processed fish,0,0,1,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/煙燻鮭魚片_Saumon fumé.jpg,B_meat_seafood,加工魚肉,processed fish,0,0,1,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/甜辣煙燻鮭魚排_Sweet Chilli Smoked Salmon Fillets.jpg,B_meat_seafood,加工魚肉,processed fish,0.034783,0.017858,0.973913,0.975
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/米蘭薩拉米切片_Salame Milano.jpg,B_meat_seafood,加工豬肉,processed pork,0.089285,0.004348,0.921428,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/胡椒熱燻鮭魚排_Peppered hot smoked salmon filets.jpg,B_meat_seafood,加工魚肉,processed fish,0,0,1,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/蘇格蘭煙燻鮭魚_Saumon fumé d'Ecosse.jpg,B_meat_seafood,加工魚肉,processed fish,0,0,1,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/蘇格蘭煙燻鮭魚兩片_Saumon fumé d'Ecosse 2 tranches.jpg,B_meat_seafood,加工魚肉,processed fish,0,0,1,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/蘋果木煙燻培根肉乾_Oberto Applewood Smoked Bacon Jerky.jpg,B_meat_seafood,加工豬肉,processed pork,0.146428,0.030434,0.864285,0.965218
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/輕煙燻鮭魚_Lightly Smoked Salmon.jpg,B_meat_seafood,加工魚肉,processed fish,0.061111,0.1,0.916667,0.88
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/阿拉斯加野生粉紅鮭魚罐頭_Wild Alaska Pink Salmon.jpg,B_meat_seafood,加工魚肉,processed fish,0.205556,0.133334,0.827778,0.946667
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/雞肉口味泡麵_Indomie Instant Noodles Baladi Chicken Flavor.jpg,B_meat_seafood,雞肉口味泡麵（是否含肉未確認）,chicken instant noodles,0.028572,0.160869,0.971429,0.921739
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/韓式烤肉風味豬肉乾_Golden Island Korean Barbecue Pork Jerky.jpg,B_meat_seafood,加工豬肉,processed pork,0.003572,0.043478,0.964286,0.943478
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/鮭魚抹醬_Paté de salmón.jpg,B_meat_seafood,加工魚肉,processed fish,0,0,1,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/三色糙米_Organic Three Rice Blend.jpg,C_seeds_nuts,乾穀物,dry grains,0.077778,0,0.883334,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/全穀混合米_RiceSelect Whole Grain Royal Blend.jpg,C_seeds_nuts,乾穀物,dry grains,0.194444,0,0.822222,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/全粒巴斯馬蒂米_Brown Basmati Rice.jpg,C_seeds_nuts,乾穀物,dry grains,0.105555,0,0.911111,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/大粒生腰果_Larissa Veronica Raw Cashews.jpg,C_seeds_nuts,堅果,nuts,0.016667,0.017391,0.955556,0.973913
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/奇亞籽_Chia Seeds.jpg,C_seeds_nuts,食用種子,seeds,0,0,1,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/巴斯馬蒂米_Monoprix Basmati Rice.jpg,C_seeds_nuts,乾穀物,dry grains,0,0,1,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/巴斯馬蒂糙米_Wholegrain Basmati Rice.jpg,C_seeds_nuts,乾穀物,dry grains,0,0,1,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/帶殼生碧根果_Nut Cravings Raw In Shell Pecans.jpg,C_seeds_nuts,堅果,nuts,1e-06,0,0.761111,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/有機加州開心果_Radha Govind Organic California Pistachios.jpg,C_seeds_nuts,堅果,nuts,0.077777,0,0.811111,0.982608
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/有機生葵花籽_Food to Live Organic Raw Sunflower Seeds.jpg,C_seeds_nuts,食用種子,seeds,0.050001,0.008695,0.933334,0.982608
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/有機生開心果_Food to Live Organic Raw Pistachios.jpg,C_seeds_nuts,堅果,nuts,0.049999,0.008696,0.938889,0.991305
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/有機白米_Larissa Veronica Organic White Rice.jpg,C_seeds_nuts,乾穀物,dry grains,0.027778,0.017392,0.96111,0.982608
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/有機碧根果_Fruitri Organic Pecan Nuts.jpg,C_seeds_nuts,堅果,nuts,0.111111,0.086956,0.911111,0.92174
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/發芽短粒糙米_Lundberg Sprouted Short Brown Rice.jpg,C_seeds_nuts,乾穀物,dry grains,0.127777,0.017392,0.894444,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/白巴斯馬蒂米_White Basmati Rice.jpg,C_seeds_nuts,乾穀物,dry grains,0,0,1,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/碧根果碎_Rancho Pecana Pecan Pieces.jpg,C_seeds_nuts,堅果,nuts,0.116667,0.113044,0.888889,0.886956
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/蜂蜜烘烤杏仁_Blue Diamond Honey Roasted Almonds.jpg,C_seeds_nuts,堅果,nuts,0.127778,0,0.872222,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/辣椒風味腰果_Sriracha Seasoned Cashews.jpg,C_seeds_nuts,堅果,nuts,0.161112,0,0.85,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/長粒糙米_Taureau Aile Brown Rice.jpg,C_seeds_nuts,乾穀物,dry grains,0,0,1,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/黑米_Natures Earthly Choice Black Rice.jpg,C_seeds_nuts,乾穀物,dry grains,0.022222,0,0.977778,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/傳統厚切洋芋片_Jays Old Fashioned Kettles.jpg,D_processed,鹹味脆片,chips,0.172222,0.008696,0.827778,0.991305
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/兔形牛奶巧克力_Frankford Milk Chocolate Bunny.jpg,D_processed,糖果與巧克力,candy,0.166667,0.008696,0.844445,0.973912
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/動物造型餅乾_Blooms Animal Crackers.jpg,D_processed,餅乾與脆餅,cookies,0.155555,0.0,0.833333,0.973913
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/原味紅色扭條糖_Red Vines Original Red Twists.jpg,D_processed,糖果與巧克力,candy,0.1,0.052174,0.877778,0.956522
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/墨西哥奶油酥餅_Siete Mexican Shortbread Cookies.jpg,D_processed,餅乾與脆餅,cookies,0.161111,0.008696,0.844444,0.965218
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/墨西哥辣椒薄脆餅_Triscuit Zesty Jalapeno Thin Crisps.jpg,D_processed,餅乾與脆餅,cookies,0.177778,0.008696,0.822222,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/是拉差辣醬風味玉米片_Doritos Golden Sriracha Tortilla Chips.jpg,D_processed,鹹味脆片,chips,0.094444,0,0.905555,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/有機石榴混合果汁_Lakewood Organic Pomegranate Juice Blend.jpg,D_processed,果蔬飲料,juice,0.283333,0.034783,0.711111,0.973913
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/牙買加綜合香料_Its Delish Jamaican Island Spice.jpg,D_processed,抹醬與調味品,sauce,0.044445,0,0.966667,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/玉米片_Juantonio Tortilla Chips.jpg,D_processed,鹹味脆片,chips,0.172222,0,0.844444,0.991304
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/綜合莓果軟糖_Jolly Rancher Very Berry Gummies.jpg,D_processed,糖果與巧克力,candy,0.2,0.086956,0.805556,0.904347
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/草莓柑橘風味飲料_Hawaiian Punch Strawberry Citrus.jpg,D_processed,果蔬飲料,juice,0.272222,0.026087,0.733333,0.982609
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/薄荷白李果醬_Girl Meets Dirt Shiro Plum Mint Preserve.jpg,D_processed,抹醬與調味品,sauce,0.183333,0.078261,0.816666,0.956522
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/蘋果汁_Old Orchard Apple Juice.jpg,D_processed,果蔬飲料,juice,0.244444,0,0.75,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/蘋果汁_Seneca Apple Juice.jpg,D_processed,果蔬飲料,juice,0.233333,0,0.755555,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/蛇形軟糖_Haribo Rattle Snakes Gummies.jpg,D_processed,糖果與巧克力,candy,0.127778,0.034782,0.872222,0.965218
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/蜂蜜第戎芥末沙拉醬_Briannas Dijon Honey Mustard Dressing.jpg,D_processed,抹醬與調味品,sauce,0.044444,0,0.955556,0.991304
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/蜜桃大黃果醬_Grandmas Peach Rhubarb Jam.jpg,D_processed,抹醬與調味品,sauce,0.261111,0.008696,0.794444,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/酸奶油洋蔥脆餅_Goldfish Sour Cream Onion Crisps.jpg,D_processed,餅乾與脆餅,cookies,0.144444,0.069565,0.877777,0.930435
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/酸奶油蔬菜脆片_Terra Sour Cream Vegetable Chips.jpg,D_processed,鹹味脆片,chips,0.183333,0.086957,0.833333,0.930435
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/修護身體乳_Dove Body Love Restoring Care.jpg,E_nonfood,非食品,non-food,0.261111,0.13913,0.6,0.947826
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/免沖洗護髮乳_Leave-In Conditioner.jpg,E_nonfood,非食品,non-food,0.366666,0.269566,0.572222,0.634783
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/勃根地紅染髮劑_Schwarzkopf Brilliance Burgundy Chic.jpg,E_nonfood,非食品,non-food,0,0.052173,1,0.87826
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/外用貼布_Salonpas Pain Relief Patches.jpg,E_nonfood,非食品,non-food,0.216667,0.156521,0.883333,0.834782
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/嬰兒濕紙巾_Bambi Fresh and Clean Wipes.jpg,E_nonfood,非食品,non-food,0.050001,0.147827,0.983333,0.869565
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/有機夜用衛生棉_Cora Organic Overnight Pad.jpg,E_nonfood,非食品,non-food,0.066667,0,0.888889,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/檸檬香體噴霧_Lemon Lover Deo Bodyspray.jpg,E_nonfood,非食品,non-food,0.416667,0.104348,0.661111,0.87826
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/每日保濕沐浴乳_Aveeno Daily Moisturising Body Wash.jpg,E_nonfood,非食品,non-food,0.288889,0.078261,0.883333,0.956522
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/洋甘菊護手霜_Camomile Hand Cream.jpg,E_nonfood,非食品,non-food,0.294444,0.269565,0.655555,0.878261
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/海洋香氛護手霜_Ocean Bloom Hand Cream.jpg,E_nonfood,非食品,non-food,0,0,1,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/清爽止汗劑_Nivea Men Cool Kick.jpg,E_nonfood,非食品,non-food,0.283333,0.0,0.638889,0.913044
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/熊爪香體膏_Old Spice Bearglove Deodorant Stick.jpg,E_nonfood,非食品,non-food,0.327778,0.304348,0.7,0.765218
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/熱防護護髮乳_Kerastase Genesis Defense Thermique.jpg,E_nonfood,非食品,non-food,0.405555,0.147825,0.611111,0.67826
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/石榴豐盈洗髮精_Burts Bees Pomegranate Shampoo.jpg,E_nonfood,非食品,non-food,0.261111,0.295652,0.522223,0.973913
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/芒果泥膜_Dot and Key Mango Detan Clay Mask.jpg,E_nonfood,非食品,non-food,0.111111,0.33913,0.766667,0.791304
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/西瓜清涼防曬乳_Dot and Key Watermelon Cooling Sunscreen.jpg,E_nonfood,非食品,non-food,0.111111,0.06087,0.705555,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/身體乳_Amara Body Milk.jpg,E_nonfood,非食品,non-food,0.177778,0.017392,0.688889,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/隔音耳塞_Macks Earplugs.jpg,E_nonfood,非食品,non-food,0.172222,0.165218,0.877778,0.800001
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/雙層面紙_Double Layer Facial Tissues.jpg,E_nonfood,非食品,non-food,0.011111,0.008696,0.994444,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/食品保鮮膜_Kirkland Stretch Tite Plastic Food Wrap.jpg,E_nonfood,非食品,non-food,0.294444,0,0.644444,1
+food_dataset.zip:food_dataset/ham/ham_001.jpg,food_ham_sausage,,ham,,,,
+food_dataset.zip:food_dataset/ham/ham_002.jpg,food_ham_sausage,,ham,,,,
+food_dataset.zip:food_dataset/ham/ham_003.jpg,food_ham_sausage,,ham,,,,
+food_dataset.zip:food_dataset/ham/ham_004.jpg,food_ham_sausage,,ham,,,,
+food_dataset.zip:food_dataset/ham/ham_005.jpg,food_ham_sausage,,ham,,,,
+food_dataset.zip:food_dataset/ham/ham_006.jpg,food_ham_sausage,,ham,,,,
+food_dataset.zip:food_dataset/ham/ham_007.jpg,food_ham_sausage,,ham,,,,
+food_dataset.zip:food_dataset/ham/ham_008.jpg,food_ham_sausage,,ham,,,,
+food_dataset.zip:food_dataset/ham/ham_009.jpg,food_ham_sausage,,ham,,,,
+food_dataset.zip:food_dataset/ham/ham_010.jpg,food_ham_sausage,,ham,,,,
+food_dataset.zip:food_dataset/ham/ham_011.jpg,food_ham_sausage,,ham,,,,
+food_dataset.zip:food_dataset/ham/ham_012.jpg,food_ham_sausage,,ham,,,,
+food_dataset.zip:food_dataset/ham/ham_013.jpg,food_ham_sausage,,ham,,,,
+food_dataset.zip:food_dataset/ham/ham_014.jpg,food_ham_sausage,,ham,,,,
+food_dataset.zip:food_dataset/ham/ham_015.jpg,food_ham_sausage,,ham,,,,
+food_dataset.zip:food_dataset/sausage/sausage_001.jpg,food_ham_sausage,,sausage,,,,
+food_dataset.zip:food_dataset/sausage/sausage_002.jpg,food_ham_sausage,,sausage,,,,
+food_dataset.zip:food_dataset/sausage/sausage_003.jpg,food_ham_sausage,,sausage,,,,
+food_dataset.zip:food_dataset/sausage/sausage_004.jpg,food_ham_sausage,,sausage,,,,
+food_dataset.zip:food_dataset/sausage/sausage_005.jpg,food_ham_sausage,,sausage,,,,
+food_dataset.zip:food_dataset/sausage/sausage_006.jpg,food_ham_sausage,,sausage,,,,
+food_dataset.zip:food_dataset/sausage/sausage_007.jpg,food_ham_sausage,,sausage,,,,
+food_dataset.zip:food_dataset/sausage/sausage_008.jpg,food_ham_sausage,,sausage,,,,
+food_dataset.zip:food_dataset/sausage/sausage_009.jpg,food_ham_sausage,,sausage,,,,
+food_dataset.zip:food_dataset/sausage/sausage_010.jpg,food_ham_sausage,,sausage,,,,
+food_dataset.zip:food_dataset/sausage/sausage_011.jpg,food_ham_sausage,,sausage,,,,
+food_dataset.zip:food_dataset/sausage/sausage_012.jpg,food_ham_sausage,,sausage,,,,
+food_dataset.zip:food_dataset/sausage/sausage_013.jpg,food_ham_sausage,,sausage,,,,
+food_dataset.zip:food_dataset/sausage/sausage_014.jpg,food_ham_sausage,,sausage,,,,
+food_dataset.zip:food_dataset/sausage/sausage_015.jpg,food_ham_sausage,,sausage,,,,
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,raisins,0.146875,0.444444,0.257812,0.649074
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,milk,0.234896,0.320371,0.340104,0.587037
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,juice,0.332813,0.293518,0.431771,0.572222
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,cookies,0.431771,0.284259,0.525,0.56574
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,granola bar,0.518229,0.316667,0.628125,0.568519
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,pasta,0.621875,0.378704,0.718229,0.60463
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,macaroni,0.705208,0.27037,0.807812,0.542592
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,sauce,0.831771,0.293518,0.902083,0.498148
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,butter,0.228126,0.604629,0.330209,0.71111
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,butter,0.356772,0.565741,0.455209,0.689815
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,can,0.11823,0.625926,0.2,0.767593
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,can,0.188021,0.701852,0.269792,0.853704
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,can,0.300001,0.666667,0.371876,0.813889
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,can,0.403124,0.649074,0.469792,0.8
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,can,0.859896,0.492592,0.932812,0.622222
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,mustard,0.471876,0.577778,0.555209,0.78611
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,can,0.544791,0.521297,0.60677,0.68426
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,can,0.628125,0.550926,0.697917,0.725
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,ketchup,0.706771,0.444444,0.778125,0.67037
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,ketchup,0.781771,0.500926,0.847917,0.701852
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo1.jpg,multi,,can,0.86198,0.636111,0.940105,0.761111
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo10.jpg,multi,,crackers,0.307813,0,0.509375,0.304167
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo10.jpg,multi,,mustard,0.23125,0.145833,0.365625,0.433333
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo10.jpg,multi,,can,0.165625,0.274999,0.298437,0.491667
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo10.jpg,multi,,canned meat,0.1625,0.45,0.3125,0.625
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo10.jpg,multi,,drill,0.523438,0.20625,0.698438,0.416666
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo10.jpg,multi,,bowl,0.387501,0.333333,0.590626,0.550001
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo10.jpg,multi,,can,0.454687,0.360417,0.515624,0.50625
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo10.jpg,multi,,mug,0.674999,0.154167,0.821875,0.360417
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo10.jpg,multi,,bottle,0.784374,0.0375,0.992188,0.46875
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo10.jpg,multi,,bowl,0.625,0.439584,0.829688,0.654166
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo11.jpg,multi,,mug,0.295312,0.183333,0.415625,0.377083
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo11.jpg,multi,,cup,0.517187,0.129166,0.590625,0.25625
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo11.jpg,multi,,marker,0.5625,0.29375,0.679688,0.33125
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo11.jpg,multi,,marker,0.707812,0.264584,0.768749,0.475
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo11.jpg,multi,,toy,0.034375,0.427083,0.268749,0.660416
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo12.jpg,multi,,bottle,0.5125,0.125,0.607812,0.40625
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo12.jpg,multi,,toy,0.634375,0.270833,0.729687,0.477083
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo12.jpg,multi,,container,0.721874,0.295833,0.842188,0.433333
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo12.jpg,multi,,wipes,0.3125,0.366667,0.4875,0.835417
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo12.jpg,multi,,cup,0.178125,0.4875,0.276562,0.654167
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo12.jpg,multi,,mug,0.479687,0.433333,0.571875,0.612501
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo12.jpg,multi,,mug,0.526563,0.387499,0.665625,0.566666
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo12.jpg,multi,,marker,0.723437,0.366667,0.75625,0.524999
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo12.jpg,multi,,marker,0.603125,0.525001,0.637501,0.720834
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo2.jpg,multi,,banana,0.354687,0.133333,0.475,0.501389
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo2.jpg,multi,,bottle,0.229688,0.270834,0.414844,0.541667
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo2.jpg,multi,,cup,0.467188,0.376389,0.55,0.519445
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo2.jpg,multi,,bottle,0.488281,0.440277,0.579687,0.706944
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo2.jpg,multi,,crackers,0.560156,0.311112,0.717968,0.875001
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo2.jpg,multi,,can,0.367969,0.506945,0.489843,0.729167
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo2.jpg,multi,,drill,0.320313,0.591666,0.511719,0.870833
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo2.jpg,multi,,toy,0.439844,0.013889,0.542188,0.329167
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo3.jpg,multi,,mustard,0.384374,0.229166,0.492188,0.474999
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo3.jpg,multi,,drill,0.534375,0.24375,0.728125,0.504166
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo3.jpg,multi,,can,0.228124,0.308333,0.304688,0.468751
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo3.jpg,multi,,mug,0.295312,0.370833,0.398438,0.570833
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo3.jpg,multi,,can,0.204687,0.433333,0.271875,0.566666
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo3.jpg,multi,,canned meat,0.042188,0.562499,0.187501,0.760417
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo3.jpg,multi,,mug,0.457813,0.483333,0.590625,0.65625
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo3.jpg,multi,,crackers,0.606251,0.464583,0.898438,0.85
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo3.jpg,multi,,bowl,0.184374,0.606249,0.392188,0.854166
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo3.jpg,multi,,bowl,0.371874,0.766667,0.579688,1.0
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo4.jpg,multi,,wipes,0.134375,0.0875,0.320313,0.397917
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo4.jpg,multi,,coffee,0.05,0.33125,0.2125,0.55
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo4.jpg,multi,,toy,0.329688,0.137499,0.4625,0.379166
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo4.jpg,multi,,eraser,0.351563,0.358333,0.515625,0.466666
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo4.jpg,multi,,container,0.342188,0.308333,0.525,0.570833
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo4.jpg,multi,,cup,0.529688,0.2875,0.61875,0.439583
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo4.jpg,multi,,toy,0.621875,0.3125,0.692187,0.508333
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo4.jpg,multi,,container,0.654688,0.312501,0.945312,0.639584
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo4.jpg,multi,,marker,0.2,0.39375,0.304688,0.504167
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo4.jpg,multi,,marker,0.870312,0.512499,0.970312,0.691667
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo4.jpg,multi,,mug,0.509375,0.527083,0.637501,0.727083
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo4.jpg,multi,,cup,0.765625,0.695833,0.898437,0.895833
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo5.jpg,multi,,wipes,0.279688,0.029167,0.46875,0.456249
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo5.jpg,multi,,nuts,0.592187,0.260417,0.737501,0.460417
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo5.jpg,multi,,cup,0.657812,0.460417,0.807812,0.708333
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo5.jpg,multi,,toy,0.328125,0.479167,0.442187,0.758333
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo6.jpg,multi,,lid,0.3,0.039583,0.4125,0.210417
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo6.jpg,multi,,ball,0.526563,0.262499,0.709375,0.516667
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo6.jpg,multi,,pencil,0.0875,0.1875,0.529688,0.527084
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo6.jpg,multi,,coin,0.29375,0.597916,0.3625,0.683334
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo6.jpg,multi,,lighter,0.490625,0.65,0.554687,0.960417
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,dressing,0.252083,0.191667,0.336979,0.483334
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,can,0.459896,0.307407,0.531771,0.462037
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,can,0.377084,0.320371,0.450001,0.432407
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,can,0.430208,0.216666,0.505208,0.373147
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,can,0.418229,0.137037,0.5,0.257407
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,can,0.365104,0.210185,0.440104,0.337963
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,cheese,0.547917,0.172222,0.625,0.394444
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,can,0.634895,0.280556,0.718229,0.47963
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,can,0.731771,0.299075,0.831771,0.506482
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,can,0.697917,0.183333,0.793229,0.364814
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,pasta,0.446875,0.53889,0.730209,0.645371
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,pudding,0.386979,0.672222,0.484896,0.817592
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,raisins,0.480209,0.657407,0.578126,0.832407
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,raisins,0.592187,0.649074,0.7,0.844444
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,butter,0.425,0.767592,0.490104,0.883333
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,butter,0.796875,0.556481,0.899999,0.666666
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,granola bar,0.722916,0.631481,0.869792,0.885185
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,popcorn,0.819792,0.649074,0.897917,0.782407
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo7.jpg,multi,,mustard,0.455209,0.826851,0.627084,0.989814
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg,multi,,macaroni,0.286979,0.533333,0.357813,0.761111
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg,multi,,granola bar,0.340104,0.560186,0.403125,0.826852
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg,multi,,raisins,0.396875,0.556481,0.434895,0.746297
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg,multi,,snack,0.434896,0.591667,0.469792,0.737963
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg,multi,,snack,0.469791,0.649074,0.511979,0.728704
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg,multi,,sauce,0.519791,0.500926,0.568229,0.693519
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg,multi,,ketchup,0.571875,0.494444,0.622917,0.697222
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg,multi,,mustard,0.634895,0.476852,0.686979,0.678704
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg,multi,,cheese,0.703125,0.524074,0.768229,0.680556
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg,multi,,can,0.781771,0.512037,0.861979,0.661111
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg,multi,,can,0.778125,0.643518,0.838021,0.782408
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg,multi,,can,0.571875,0.64537,0.630208,0.8
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg,multi,,can,0.507812,0.680556,0.565104,0.803704
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg,multi,,can,0.425001,0.737963,0.48698,0.871296
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg,multi,,can,0.705209,0.675926,0.769792,0.803704
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg,multi,,can,0.642188,0.746297,0.705209,0.853704
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,macaroni,0.357812,0.261112,0.459896,0.498148
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,cookies,0.443229,0.351853,0.571875,0.483333
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,cheese,0.55677,0.430556,0.642188,0.521297
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,sauce,0.636979,0.409259,0.736979,0.560185
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,milk,0.3,0.488889,0.405208,0.737963
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,can,0.425001,0.488889,0.477083,0.60463
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,pudding,0.493229,0.515741,0.559897,0.625926
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,pasta,0.496875,0.512037,0.611979,0.720371
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,mayo,0.621875,0.515741,0.696875,0.711111
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,mustard,0.432813,0.600926,0.497917,0.794444
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,ketchup,0.581771,0.649074,0.682813,0.871296
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,can,0.367188,0.612963,0.432813,0.746296
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,cheese,0.496875,0.693518,0.571875,0.898148
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,can,0.307812,0.737963,0.394792,0.910185
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,can,0.380208,0.728704,0.45,0.853704
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,can,0.25,0.821296,0.334896,0.977778
+標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo9.jpg,multi,,butter,0.436979,0.821296,0.542187,0.972222
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo1.jpg,multi,,pastry,0.465,0,0.975,0.255
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo1.jpg,multi,,shrimp salad,0.755,0.235,0.975,0.398
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo1.jpg,multi,,shrimp salad,0.055,0.435,0.29,0.61
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo1.jpg,multi,,pepper,0.43,0.295,0.665,0.42
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo1.jpg,multi,,pickle,0.29,0.34,0.465,0.448
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo1.jpg,multi,,pickle,0.6,0.38,0.735,0.49
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo1.jpg,multi,,cucumber,0.3,0.445,0.475,0.57
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo1.jpg,multi,,tomato,0.41,0.495,0.6,0.61
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo1.jpg,multi,,celery,0.565,0.445,0.725,0.585
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo1.jpg,multi,,dip,0.47,0.41,0.57,0.48
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo1.jpg,multi,,dip,0.195,0.59,0.375,0.725
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo1.jpg,multi,,olive,0.38,0.63,0.535,0.745
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo1.jpg,multi,,blueberry,0.365,0.765,0.6,0.93
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo1.jpg,multi,,blackberry,0.5,0.77,0.65,0.905
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo10.jpg,multi,,folder,0.19,0.335,0.66,0.745
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo10.jpg,multi,,calculator,0.51,0.405,0.6,0.48
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo10.jpg,multi,,calculator,0.79,0.335,0.9,0.43
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo10.jpg,multi,,pen,0.305,0.495,0.395,0.59
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo10.jpg,multi,,apple,0.08,0.695,0.178,0.84
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo10.jpg,multi,,orange,0.185,0.7,0.25,0.78
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo10.jpg,multi,,orange,0.17,0.765,0.24,0.86
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo10.jpg,multi,,banana,0.515,0.545,0.72,0.85
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo10.jpg,multi,,orange,0.6,0.565,0.675,0.68
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo10.jpg,multi,,kiwi,0.655,0.59,0.71,0.69
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo10.jpg,multi,,apple,0.7,0.615,0.795,0.705
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo10.jpg,multi,,apple,0.7,0.675,0.8,0.85
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo10.jpg,multi,,orange,0.65,0.69,0.7,0.77
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo2.jpg,multi,,glasses case,0.01,0.205,0.455,0.36
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo2.jpg,multi,,watch,0.285,0.135,0.725,0.33
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo2.jpg,multi,,plant,0.7,0,1,0.25
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo2.jpg,multi,,notebook,0.445,0.24,0.94,0.65
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo2.jpg,multi,,pen,0.53,0.335,0.77,0.565
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo2.jpg,multi,,fitness band,0.755,0.32,0.93,0.45
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo2.jpg,multi,,sunglasses,0.03,0.37,0.275,0.625
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo2.jpg,multi,,cell phone,0.245,0.39,0.62,0.73
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo2.jpg,multi,,wallet,0.135,0.605,0.445,0.855
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo2.jpg,multi,,camera lens,0.425,0.755,0.6,0.92
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo2.jpg,multi,,camera,0.57,0.635,0.89,0.86
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo3.jpg,multi,,handbag,0,0.09,0.43,1
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo3.jpg,multi,,cell phone,0.21,0.08,0.39,0.535
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo3.jpg,multi,,earphones,0.2,0,0.56,0.27
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo3.jpg,multi,,perfume,0.35,0.225,0.595,0.6
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo3.jpg,multi,,cosmetics,0.3,0.5,0.47,0.71
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo3.jpg,multi,,cosmetics,0.5,0.58,0.615,0.83
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo3.jpg,multi,,tablet,0.575,0.135,0.965,0.905
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo4.jpg,multi,,sponge,0.095,0.205,0.37,0.415
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo4.jpg,multi,,soap,0.445,0.276,0.76,0.437
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo4.jpg,multi,,brush,0.555,0.485,0.81,0.55
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo4.jpg,multi,,toothbrush,0.86,0.275,0.905,0.615
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo4.jpg,multi,,pump bottle,0.085,0.478,0.305,0.81
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo4.jpg,multi,,pump bottle,0.355,0.528,0.55,0.805
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo4.jpg,multi,,candle,0.62,0.625,0.885,0.795
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo5.jpg,multi,,folder,0.125,0.085,0.35,0.345
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo5.jpg,multi,,pouch,0.38,0.22,0.49,0.36
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo5.jpg,multi,,cell phone,0.505,0.25,0.637,0.352
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo5.jpg,multi,,handbag,0.365,0.095,0.895,0.47
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo5.jpg,multi,,belt,0.125,0.37,0.375,0.485
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo5.jpg,multi,,clothes,0.105,0.49,0.34,0.9
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo5.jpg,multi,,scarf,0.34,0.37,0.65,0.7
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo5.jpg,multi,,sunglasses,0.695,0.515,0.83,0.58
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo5.jpg,multi,,shoes,0.63,0.59,0.905,0.915
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo5.jpg,multi,,camera,0.375,0.74,0.5,0.875
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo5.jpg,multi,,watch,0.548,0.685,0.588,0.87
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo6.jpg,multi,,drink,0.13,0.245,0.44,0.575
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo6.jpg,multi,,cosmetics,0.415,0.45,0.48,0.67
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo6.jpg,multi,,perfume,0.51,0.435,0.58,0.672
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo6.jpg,multi,,handbag,0.58,0.15,1,0.67
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo6.jpg,multi,,cosmetics,0.545,0.7,0.775,0.94
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo6.jpg,multi,,clothes,0,0.65,1,1
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo7.jpg,multi,,jewelry,0.11,0.335,0.17,0.385
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo7.jpg,multi,,memory card,0.195,0.335,0.27,0.39
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo7.jpg,multi,,power bank,0.355,0.255,0.645,0.355
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo7.jpg,multi,,wallet,0.74,0.24,0.93,0.435
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo7.jpg,multi,,cosmetics,0.245,0.427,0.29,0.537
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo7.jpg,multi,,notebook,0.345,0.405,0.6,0.68
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo7.jpg,multi,,pen,0.62,0.43,0.65,0.655
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo7.jpg,multi,,watch,0.66,0.385,0.71,0.71
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo7.jpg,multi,,notebook,0.745,0.51,1,0.75
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo7.jpg,multi,,book,0,0.585,0.26,0.855
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo7.jpg,multi,,glasses,0.325,0.73,0.58,0.785
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo7.jpg,multi,,cosmetics,0.605,0.7,0.685,0.85
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo8.jpg,multi,,calculator,0.175,0.26,0.41,0.6
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo8.jpg,multi,,pen,0.405,0.39,0.45,0.81
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo8.jpg,multi,,pen,0.445,0.295,0.49,0.66
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo8.jpg,multi,,pen,0.5,0.335,0.525,0.65
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo8.jpg,multi,,tape,0.61,0.21,0.77,0.69
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo9.jpg,multi,,hat,0,0,0.72,0.5
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo9.jpg,multi,,wallet,0.48,0,0.99,0.28
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo9.jpg,multi,,jewelry,0.8,0.18,1,0.285
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo9.jpg,multi,,plant,0,0.27,0.735,0.615
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo9.jpg,multi,,clothes,0.69,0.3,1,0.705
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo9.jpg,multi,,watch,0.085,0.57,0.22,0.745
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo9.jpg,multi,,camera,0.4,0.65,0.77,0.83
+標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo9.jpg,multi,,clothes,0.05,0.63,1,1

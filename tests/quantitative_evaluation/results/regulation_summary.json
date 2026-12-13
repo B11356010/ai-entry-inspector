@@ -1,0 +1,113 @@
+{
+  "en": {
+    "n": 143,
+    "hits": 143,
+    "hit_rate": 1.0,
+    "by_group": {
+      "A_plant": {
+        "hits": 20,
+        "n": 20,
+        "hit_rate": 1.0
+      },
+      "B_meat_seafood": {
+        "hits": 33,
+        "n": 33,
+        "hit_rate": 1.0
+      },
+      "C_seeds_nuts": {
+        "hits": 20,
+        "n": 20,
+        "hit_rate": 1.0
+      },
+      "D_processed": {
+        "hits": 20,
+        "n": 20,
+        "hit_rate": 1.0
+      },
+      "E_nonfood": {
+        "hits": 20,
+        "n": 20,
+        "hit_rate": 1.0
+      },
+      "food_ham_sausage": {
+        "hits": 30,
+        "n": 30,
+        "hit_rate": 1.0
+      }
+    }
+  },
+  "zh": {
+    "n": 143,
+    "hits": 143,
+    "hit_rate": 1.0,
+    "by_group": {
+      "A_plant": {
+        "hits": 20,
+        "n": 20,
+        "hit_rate": 1.0
+      },
+      "B_meat_seafood": {
+        "hits": 33,
+        "n": 33,
+        "hit_rate": 1.0
+      },
+      "C_seeds_nuts": {
+        "hits": 20,
+        "n": 20,
+        "hit_rate": 1.0
+      },
+      "D_processed": {
+        "hits": 20,
+        "n": 20,
+        "hit_rate": 1.0
+      },
+      "E_nonfood": {
+        "hits": 20,
+        "n": 20,
+        "hit_rate": 1.0
+      },
+      "food_ham_sausage": {
+        "hits": 30,
+        "n": 30,
+        "hit_rate": 1.0
+      }
+    }
+  },
+  "both": {
+    "n": 143,
+    "hits": 143,
+    "hit_rate": 1.0,
+    "by_group": {
+      "A_plant": {
+        "hits": 20,
+        "n": 20,
+        "hit_rate": 1.0
+      },
+      "B_meat_seafood": {
+        "hits": 33,
+        "n": 33,
+        "hit_rate": 1.0
+      },
+      "C_seeds_nuts": {
+        "hits": 20,
+        "n": 20,
+        "hit_rate": 1.0
+      },
+      "D_processed": {
+        "hits": 20,
+        "n": 20,
+        "hit_rate": 1.0
+      },
+      "E_nonfood": {
+        "hits": 20,
+        "n": 20,
+        "hit_rate": 1.0
+      },
+      "food_ham_sausage": {
+        "hits": 30,
+        "n": 30,
+        "hit_rate": 1.0
+      }
+    }
+  }
+}

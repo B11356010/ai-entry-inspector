@@ -1,0 +1,4 @@
+image_file,image_width,image_height,gt_label,gt_label_zh,x1,y1,x2,y2,category,notes
+example_01.jpg,1200,900,orange,橘子,100,200,300,400,plant_products,範例列：請刪掉，改填 D:\ai-entry-inspector 的實際圖片與框
+example_01.jpg,1200,900,watch,手錶,500,150,650,300,other,範例列：請刪掉
+example_02.jpg,1200,900,plush toy,玩偶,200,300,500,700,other,範例列：請刪掉

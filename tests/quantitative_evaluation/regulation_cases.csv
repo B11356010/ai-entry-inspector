@@ -1,0 +1,7 @@
+case_id,name,ingredients,origin,quantity,purpose,expected_rule_id,expected_status,notes
+R01,肉乾,豬肉乾,台灣,2 包,個人自用,meat_products,needs_review,規則 id 與 expected_status 來自 data/regulation_rules.json 與 regulation_checker.py 現行行為
+R02,鹹蛋魚皮,鹹蛋魚皮,泰國,1 包,個人自用,seafood_products,needs_review,seafood_products 同時有 keywords 與 product_types（fish_skin_snack）兩路命中
+R03,新鮮橘子,新鮮橘子,日本,500 公克,個人自用,plant_products,needs_review,T05 重新測試用過的物品
+R04,起司,起司,法國,1 塊,個人自用,egg_dairy_products,needs_review,
+R05,含肉泡麵,含肉泡麵,韓國,2 包,個人自用,processed_foods,needs_review,
+R06,衣服,棉質上衣,台灣,1 件,個人自用,,insufficient_info,預期查無規則：predicted_rule_ids 留空才算命中

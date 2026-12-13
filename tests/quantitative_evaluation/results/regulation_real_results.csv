@@ -1,0 +1,144 @@
+image,group,label_zh,label_en,expected_rule,matched_rule_ids,status,hit
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV001.jpg,A_plant,蘋果,apple,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV002.jpg,A_plant,蘋果,apple,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV003.jpg,A_plant,香蕉,banana,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV004.jpg,A_plant,香蕉,banana,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV005.jpg,A_plant,柳橙,orange,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV006.jpg,A_plant,柳橙,orange,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV007.jpg,A_plant,奇異果,kiwi,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV008.jpg,A_plant,奇異果,kiwi,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV009.jpg,A_plant,梨子,pear,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV010.jpg,A_plant,梨子,pear,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV011.jpg,A_plant,胡蘿蔔,carrot,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV012.jpg,A_plant,胡蘿蔔,carrot,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV013.jpg,A_plant,小黃瓜,cucumber,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV014.jpg,A_plant,小黃瓜,cucumber,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV015.jpg,A_plant,茄子,eggplant,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV016.jpg,A_plant,茄子,eggplant,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV017.jpg,A_plant,洋蔥,onion,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV018.jpg,A_plant,洋蔥,onion,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV019.jpg,A_plant,甜椒,bell pepper,plant_products,plant_products,needs_review,1
+A蔬菜水果類.zip:蔬果-拿掉名稱/FV020.jpg,A_plant,甜椒,bell pepper,plant_products,plant_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/切片培根_CP Sliced Bacon.jpg,B_meat_seafood,加工豬肉,processed pork,meat_products,meat_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/切片熟燻香腸_Holmes Smokehouse Sliced Smoked Sausage.jpg,B_meat_seafood,加工混合肉（豬肉與牛肉）,processed mixed meat,meat_products,meat_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/加泰隆尼亞式鮪魚罐頭_Saupiquet Thon à la Catalane.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/原味夏季香腸_Old Wisconsin Original Summer Sausage.jpg,B_meat_seafood,加工混合肉（豬肉與牛肉）,processed mixed meat,meat_products,meat_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/原味牛肉乾_Original Beef Jerky.jpg,B_meat_seafood,加工牛肉,processed beef,meat_products,meat_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/原味野生鮭魚罐頭_Saumon sauvage au naturel.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/原汁鮪魚片_Thunfisch Filet im eigenen Saft.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/山毛櫸木煙燻蘇格蘭鮭魚_Saumon fumé d'Ecosse.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/林肯郡風味素香腸_Cauldron Lincolnshire Sausages.jpg,B_meat_seafood,素香腸,vegetarian sausage,meat_products,meat_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/橄欖油鯖魚片_ASDA Mackerel Fillets in Olive Oil.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/橡木與山毛櫸木煙燻鮭魚片_Smoked Salmon Slices Oak & Beech Wood Smoked.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/檸檬巴西里熱燻鮭魚_2 Lemon & parsley hot smoked salmon fillets.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/水煮長鰭鮪魚袋_StarKist Albacore White Tuna in Water.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/沙丁魚罐頭_Rica Sardines.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/法式乾香腸_Saucisson Sec.jpg,B_meat_seafood,加工豬肉,processed pork,meat_products,meat_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/淡橡木煙燻蘇格蘭鮭魚_SCOTTISH MILD OAK SMOKED SALMON.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/清真去骨去皮雞胸肉_Halal Boneless Skinless Chicken Breast.jpg,B_meat_seafood,生鮮雞肉,raw chicken,meat_products,meat_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/減鹽煙燻鮭魚_Salmón ahumado reducido en sal.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/火雞香腸條_Simms Snack Sticks Turkey Sausage.jpg,B_meat_seafood,加工火雞肉,processed turkey,meat_products,meat_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/煙燻鮭魚_Saumon fumé.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/煙燻鮭魚四片_Saumon fumé d'Ecosse 4 tranches.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/煙燻鮭魚片_Saumon fumé.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/甜辣煙燻鮭魚排_Sweet Chilli Smoked Salmon Fillets.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/米蘭薩拉米切片_Salame Milano.jpg,B_meat_seafood,加工豬肉,processed pork,meat_products,meat_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/胡椒熱燻鮭魚排_Peppered hot smoked salmon filets.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/蘇格蘭煙燻鮭魚_Saumon fumé d'Ecosse.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/蘇格蘭煙燻鮭魚兩片_Saumon fumé d'Ecosse 2 tranches.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/蘋果木煙燻培根肉乾_Oberto Applewood Smoked Bacon Jerky.jpg,B_meat_seafood,加工豬肉,processed pork,meat_products,meat_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/輕煙燻鮭魚_Lightly Smoked Salmon.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/阿拉斯加野生粉紅鮭魚罐頭_Wild Alaska Pink Salmon.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/雞肉口味泡麵_Indomie Instant Noodles Baladi Chicken Flavor.jpg,B_meat_seafood,雞肉口味泡麵（是否含肉未確認）,chicken instant noodles,processed_foods,meat_products;processed_foods,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/韓式烤肉風味豬肉乾_Golden Island Korean Barbecue Pork Jerky.jpg,B_meat_seafood,加工豬肉,processed pork,meat_products,meat_products,needs_review,1
+B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/鮭魚抹醬_Paté de salmón.jpg,B_meat_seafood,加工魚肉,processed fish,seafood_products,meat_products;seafood_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/三色糙米_Organic Three Rice Blend.jpg,C_seeds_nuts,乾穀物,dry grains,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/全穀混合米_RiceSelect Whole Grain Royal Blend.jpg,C_seeds_nuts,乾穀物,dry grains,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/全粒巴斯馬蒂米_Brown Basmati Rice.jpg,C_seeds_nuts,乾穀物,dry grains,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/大粒生腰果_Larissa Veronica Raw Cashews.jpg,C_seeds_nuts,堅果,nuts,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/奇亞籽_Chia Seeds.jpg,C_seeds_nuts,食用種子,seeds,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/巴斯馬蒂米_Monoprix Basmati Rice.jpg,C_seeds_nuts,乾穀物,dry grains,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/巴斯馬蒂糙米_Wholegrain Basmati Rice.jpg,C_seeds_nuts,乾穀物,dry grains,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/帶殼生碧根果_Nut Cravings Raw In Shell Pecans.jpg,C_seeds_nuts,堅果,nuts,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/有機加州開心果_Radha Govind Organic California Pistachios.jpg,C_seeds_nuts,堅果,nuts,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/有機生葵花籽_Food to Live Organic Raw Sunflower Seeds.jpg,C_seeds_nuts,食用種子,seeds,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/有機生開心果_Food to Live Organic Raw Pistachios.jpg,C_seeds_nuts,堅果,nuts,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/有機白米_Larissa Veronica Organic White Rice.jpg,C_seeds_nuts,乾穀物,dry grains,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/有機碧根果_Fruitri Organic Pecan Nuts.jpg,C_seeds_nuts,堅果,nuts,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/發芽短粒糙米_Lundberg Sprouted Short Brown Rice.jpg,C_seeds_nuts,乾穀物,dry grains,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/白巴斯馬蒂米_White Basmati Rice.jpg,C_seeds_nuts,乾穀物,dry grains,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/碧根果碎_Rancho Pecana Pecan Pieces.jpg,C_seeds_nuts,堅果,nuts,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/蜂蜜烘烤杏仁_Blue Diamond Honey Roasted Almonds.jpg,C_seeds_nuts,堅果,nuts,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/辣椒風味腰果_Sriracha Seasoned Cashews.jpg,C_seeds_nuts,堅果,nuts,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/長粒糙米_Taureau Aile Brown Rice.jpg,C_seeds_nuts,乾穀物,dry grains,plant_products,plant_products,needs_review,1
+C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/黑米_Natures Earthly Choice Black Rice.jpg,C_seeds_nuts,乾穀物,dry grains,plant_products,plant_products,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/傳統厚切洋芋片_Jays Old Fashioned Kettles.jpg,D_processed,鹹味脆片,chips,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/兔形牛奶巧克力_Frankford Milk Chocolate Bunny.jpg,D_processed,糖果與巧克力,candy,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/動物造型餅乾_Blooms Animal Crackers.jpg,D_processed,餅乾與脆餅,cookies,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/原味紅色扭條糖_Red Vines Original Red Twists.jpg,D_processed,糖果與巧克力,candy,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/墨西哥奶油酥餅_Siete Mexican Shortbread Cookies.jpg,D_processed,餅乾與脆餅,cookies,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/墨西哥辣椒薄脆餅_Triscuit Zesty Jalapeno Thin Crisps.jpg,D_processed,餅乾與脆餅,cookies,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/是拉差辣醬風味玉米片_Doritos Golden Sriracha Tortilla Chips.jpg,D_processed,鹹味脆片,chips,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/有機石榴混合果汁_Lakewood Organic Pomegranate Juice Blend.jpg,D_processed,果蔬飲料,juice,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/牙買加綜合香料_Its Delish Jamaican Island Spice.jpg,D_processed,抹醬與調味品,sauce,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/玉米片_Juantonio Tortilla Chips.jpg,D_processed,鹹味脆片,chips,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/綜合莓果軟糖_Jolly Rancher Very Berry Gummies.jpg,D_processed,糖果與巧克力,candy,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/草莓柑橘風味飲料_Hawaiian Punch Strawberry Citrus.jpg,D_processed,果蔬飲料,juice,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/薄荷白李果醬_Girl Meets Dirt Shiro Plum Mint Preserve.jpg,D_processed,抹醬與調味品,sauce,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/蘋果汁_Old Orchard Apple Juice.jpg,D_processed,果蔬飲料,juice,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/蘋果汁_Seneca Apple Juice.jpg,D_processed,果蔬飲料,juice,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/蛇形軟糖_Haribo Rattle Snakes Gummies.jpg,D_processed,糖果與巧克力,candy,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/蜂蜜第戎芥末沙拉醬_Briannas Dijon Honey Mustard Dressing.jpg,D_processed,抹醬與調味品,sauce,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/蜜桃大黃果醬_Grandmas Peach Rhubarb Jam.jpg,D_processed,抹醬與調味品,sauce,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/酸奶油洋蔥脆餅_Goldfish Sour Cream Onion Crisps.jpg,D_processed,餅乾與脆餅,cookies,processed_foods,processed_foods,needs_review,1
+D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/酸奶油蔬菜脆片_Terra Sour Cream Vegetable Chips.jpg,D_processed,鹹味脆片,chips,processed_foods,processed_foods,needs_review,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/修護身體乳_Dove Body Love Restoring Care.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/免沖洗護髮乳_Leave-In Conditioner.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/勃根地紅染髮劑_Schwarzkopf Brilliance Burgundy Chic.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/外用貼布_Salonpas Pain Relief Patches.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/嬰兒濕紙巾_Bambi Fresh and Clean Wipes.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/有機夜用衛生棉_Cora Organic Overnight Pad.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/檸檬香體噴霧_Lemon Lover Deo Bodyspray.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/每日保濕沐浴乳_Aveeno Daily Moisturising Body Wash.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/洋甘菊護手霜_Camomile Hand Cream.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/海洋香氛護手霜_Ocean Bloom Hand Cream.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/清爽止汗劑_Nivea Men Cool Kick.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/熊爪香體膏_Old Spice Bearglove Deodorant Stick.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/熱防護護髮乳_Kerastase Genesis Defense Thermique.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/石榴豐盈洗髮精_Burts Bees Pomegranate Shampoo.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/芒果泥膜_Dot and Key Mango Detan Clay Mask.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/西瓜清涼防曬乳_Dot and Key Watermelon Cooling Sunscreen.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/身體乳_Amara Body Milk.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/隔音耳塞_Macks Earplugs.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/雙層面紙_Double Layer Facial Tissues.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/食品保鮮膜_Kirkland Stretch Tite Plastic Food Wrap.jpg,E_nonfood,非食品,non-food,(none),,insufficient_info,1
+food_dataset.zip:food_dataset/ham/ham_001.jpg,food_ham_sausage,,ham,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/ham/ham_002.jpg,food_ham_sausage,,ham,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/ham/ham_003.jpg,food_ham_sausage,,ham,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/ham/ham_004.jpg,food_ham_sausage,,ham,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/ham/ham_005.jpg,food_ham_sausage,,ham,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/ham/ham_006.jpg,food_ham_sausage,,ham,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/ham/ham_007.jpg,food_ham_sausage,,ham,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/ham/ham_008.jpg,food_ham_sausage,,ham,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/ham/ham_009.jpg,food_ham_sausage,,ham,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/ham/ham_010.jpg,food_ham_sausage,,ham,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/ham/ham_011.jpg,food_ham_sausage,,ham,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/ham/ham_012.jpg,food_ham_sausage,,ham,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/ham/ham_013.jpg,food_ham_sausage,,ham,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/ham/ham_014.jpg,food_ham_sausage,,ham,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/ham/ham_015.jpg,food_ham_sausage,,ham,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/sausage/sausage_001.jpg,food_ham_sausage,,sausage,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/sausage/sausage_002.jpg,food_ham_sausage,,sausage,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/sausage/sausage_003.jpg,food_ham_sausage,,sausage,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/sausage/sausage_004.jpg,food_ham_sausage,,sausage,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/sausage/sausage_005.jpg,food_ham_sausage,,sausage,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/sausage/sausage_006.jpg,food_ham_sausage,,sausage,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/sausage/sausage_007.jpg,food_ham_sausage,,sausage,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/sausage/sausage_008.jpg,food_ham_sausage,,sausage,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/sausage/sausage_009.jpg,food_ham_sausage,,sausage,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/sausage/sausage_010.jpg,food_ham_sausage,,sausage,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/sausage/sausage_011.jpg,food_ham_sausage,,sausage,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/sausage/sausage_012.jpg,food_ham_sausage,,sausage,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/sausage/sausage_013.jpg,food_ham_sausage,,sausage,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/sausage/sausage_014.jpg,food_ham_sausage,,sausage,meat_products,meat_products,needs_review,1
+food_dataset.zip:food_dataset/sausage/sausage_015.jpg,food_ham_sausage,,sausage,meat_products,meat_products,needs_review,1

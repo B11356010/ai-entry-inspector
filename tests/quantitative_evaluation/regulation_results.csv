@@ -1,0 +1,7 @@
+case_id,expected_rule_id,predicted_rule_ids,status
+R01,meat_products,meat_products,needs_review
+R02,seafood_products,seafood_products,needs_review
+R03,plant_products,plant_products,needs_review
+R04,egg_dairy_products,egg_dairy_products,needs_review
+R05,processed_foods,processed_foods,needs_review
+R06,,,insufficient_info

@@ -1,0 +1,1542 @@
+{
+  "notes": [
+    "parser 修正後以同一批 VLM 原始輸出（classification.raw）離線重算，未重跑模型；耗時為 Colab 原始紀錄。",
+    "whole-ocr 融合以既有 ocr_predictions_real.csv 重演；原 raw 的 prompt 已含 OCR 文字。",
+    "退化輸出（!!!!）判解析失敗，須重跑模型才可能救回。",
+    "圖片級 top1/top3 與框級 F1 為不同口徑，不可混稱。"
+  ],
+  "before_parser_fix": {
+    "detector-only": {
+      "mode": "detector-only",
+      "n_selected": 165,
+      "n_completed": 165,
+      "n_errors": 0,
+      "error_images": [],
+      "mean_seconds": 0.551,
+      "image_level_AE_food": {
+        "n_images": 143,
+        "top1_hits": 40,
+        "top1_accuracy": 0.2797,
+        "top3_hits": 49,
+        "top3_accuracy": 0.3427,
+        "any_hits": 49,
+        "any_accuracy": 0.3427,
+        "per_category": {
+          "plant": {
+            "n": 20,
+            "top1_hits": 4,
+            "top1_accuracy": 0.2,
+            "top3_hits": 4,
+            "top3_accuracy": 0.2,
+            "any_hits": 4,
+            "any_accuracy": 0.2
+          },
+          "meat_seafood": {
+            "n": 63,
+            "top1_hits": 19,
+            "top1_accuracy": 0.3016,
+            "top3_hits": 24,
+            "top3_accuracy": 0.381,
+            "any_hits": 24,
+            "any_accuracy": 0.381
+          },
+          "seeds_nuts": {
+            "n": 20,
+            "top1_hits": 1,
+            "top1_accuracy": 0.05,
+            "top3_hits": 2,
+            "top3_accuracy": 0.1,
+            "any_hits": 2,
+            "any_accuracy": 0.1
+          },
+          "processed": {
+            "n": 20,
+            "top1_hits": 3,
+            "top1_accuracy": 0.15,
+            "top3_hits": 4,
+            "top3_accuracy": 0.2,
+            "any_hits": 4,
+            "any_accuracy": 0.2
+          },
+          "non_food": {
+            "n": 20,
+            "top1_hits": 13,
+            "top1_accuracy": 0.65,
+            "top3_hits": 15,
+            "top3_accuracy": 0.75,
+            "any_hits": 15,
+            "any_accuracy": 0.75
+          }
+        },
+        "confusion_gt_x_pred_top1": {
+          "plant": {
+            "plant": 4,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 0,
+            "non_food": 0,
+            "unknown": 0,
+            "none": 16
+          },
+          "meat_seafood": {
+            "plant": 9,
+            "meat_seafood": 19,
+            "seeds_nuts": 1,
+            "processed": 1,
+            "non_food": 8,
+            "unknown": 0,
+            "none": 25
+          },
+          "seeds_nuts": {
+            "plant": 8,
+            "meat_seafood": 5,
+            "seeds_nuts": 1,
+            "processed": 0,
+            "non_food": 2,
+            "unknown": 0,
+            "none": 4
+          },
+          "processed": {
+            "plant": 7,
+            "meat_seafood": 3,
+            "seeds_nuts": 0,
+            "processed": 3,
+            "non_food": 3,
+            "unknown": 0,
+            "none": 4
+          },
+          "non_food": {
+            "plant": 0,
+            "meat_seafood": 2,
+            "seeds_nuts": 0,
+            "processed": 1,
+            "non_food": 13,
+            "unknown": 0,
+            "none": 4
+          }
+        },
+        "item_exact_any_hits": 5,
+        "item_exact_any_rate": 0.035,
+        "item_exact_top1_hits": 5,
+        "item_exact_top1_rate": 0.035,
+        "item_note": "item 精確命中以 GT label_en 為準；B/C/E 組 GT 標籤為 processed fish / dry grains / non-food 等組別詞，模型幾乎不可能精確命中，解讀時以 food 組為主。",
+        "food_ham_sausage": {
+          "ham": {
+            "n": 15,
+            "item_any": 0,
+            "item_top1": 0,
+            "category_top1": 4,
+            "item_any_rate": 0.0,
+            "item_top1_rate": 0.0,
+            "category_top1_rate": 0.2667
+          },
+          "sausage": {
+            "n": 15,
+            "item_any": 1,
+            "item_top1": 1,
+            "category_top1": 4,
+            "item_any_rate": 0.0667,
+            "item_top1_rate": 0.0667,
+            "category_top1_rate": 0.2667
+          }
+        }
+      },
+      "multi": {
+        "n_images": 22,
+        "top1_any_hit": 11,
+        "top3_any_hit": 14,
+        "any_hit": 15,
+        "n_without_known_gt_category": 4,
+        "top1_any_rate": 0.6111,
+        "top3_any_rate": 0.7778,
+        "any_rate": 0.8333,
+        "note": "multi 只報預測分類是否命中任一 GT 分類（GT 分類由 label_map.category_of 推得、unknown 框不計），不代表多物品逐一辨識正確率，不與 A-E+food 合併。"
+      },
+      "box_level_AE": {
+        "n_images": 113,
+        "n_gt_boxes": 114,
+        "iou_threshold": 0.5,
+        "overall": {
+          "tp": 18,
+          "fp": 108,
+          "fn": 96,
+          "precision": 0.1429,
+          "recall": 0.1579,
+          "f1": 0.15
+        },
+        "per_category": {
+          "meat_seafood": {
+            "tp": 1,
+            "fp": 35,
+            "fn": 33,
+            "precision": 0.0278,
+            "recall": 0.0294,
+            "f1": 0.0286
+          },
+          "non_food": {
+            "tp": 13,
+            "fp": 26,
+            "fn": 7,
+            "precision": 0.3333,
+            "recall": 0.65,
+            "f1": 0.4407
+          },
+          "plant": {
+            "tp": 4,
+            "fp": 34,
+            "fn": 16,
+            "precision": 0.1053,
+            "recall": 0.2,
+            "f1": 0.1379
+          },
+          "processed": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "seeds_nuts": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      }
+    },
+    "coarse": {
+      "mode": "coarse",
+      "n_selected": 165,
+      "n_completed": 165,
+      "n_errors": 0,
+      "error_images": [],
+      "mean_seconds": 0.535,
+      "image_level_AE_food": {
+        "n_images": 143,
+        "top1_hits": 0,
+        "top1_accuracy": 0.0,
+        "top3_hits": 0,
+        "top3_accuracy": 0.0,
+        "any_hits": 0,
+        "any_accuracy": 0.0,
+        "per_category": {
+          "plant": {
+            "n": 20,
+            "top1_hits": 0,
+            "top1_accuracy": 0.0,
+            "top3_hits": 0,
+            "top3_accuracy": 0.0,
+            "any_hits": 0,
+            "any_accuracy": 0.0
+          },
+          "meat_seafood": {
+            "n": 63,
+            "top1_hits": 0,
+            "top1_accuracy": 0.0,
+            "top3_hits": 0,
+            "top3_accuracy": 0.0,
+            "any_hits": 0,
+            "any_accuracy": 0.0
+          },
+          "seeds_nuts": {
+            "n": 20,
+            "top1_hits": 0,
+            "top1_accuracy": 0.0,
+            "top3_hits": 0,
+            "top3_accuracy": 0.0,
+            "any_hits": 0,
+            "any_accuracy": 0.0
+          },
+          "processed": {
+            "n": 20,
+            "top1_hits": 0,
+            "top1_accuracy": 0.0,
+            "top3_hits": 0,
+            "top3_accuracy": 0.0,
+            "any_hits": 0,
+            "any_accuracy": 0.0
+          },
+          "non_food": {
+            "n": 20,
+            "top1_hits": 0,
+            "top1_accuracy": 0.0,
+            "top3_hits": 0,
+            "top3_accuracy": 0.0,
+            "any_hits": 0,
+            "any_accuracy": 0.0
+          }
+        },
+        "confusion_gt_x_pred_top1": {
+          "plant": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 0,
+            "non_food": 0,
+            "unknown": 0,
+            "none": 20
+          },
+          "meat_seafood": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 3,
+            "non_food": 0,
+            "unknown": 0,
+            "none": 60
+          },
+          "seeds_nuts": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 0,
+            "non_food": 0,
+            "unknown": 0,
+            "none": 20
+          },
+          "processed": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 0,
+            "non_food": 0,
+            "unknown": 0,
+            "none": 20
+          },
+          "non_food": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 1,
+            "non_food": 0,
+            "unknown": 0,
+            "none": 19
+          }
+        },
+        "item_exact_any_hits": 0,
+        "item_exact_any_rate": 0.0,
+        "item_exact_top1_hits": 0,
+        "item_exact_top1_rate": 0.0,
+        "item_note": "item 精確命中以 GT label_en 為準；B/C/E 組 GT 標籤為 processed fish / dry grains / non-food 等組別詞，模型幾乎不可能精確命中，解讀時以 food 組為主。",
+        "food_ham_sausage": {
+          "ham": {
+            "n": 15,
+            "item_any": 0,
+            "item_top1": 0,
+            "category_top1": 0,
+            "item_any_rate": 0.0,
+            "item_top1_rate": 0.0,
+            "category_top1_rate": 0.0
+          },
+          "sausage": {
+            "n": 15,
+            "item_any": 0,
+            "item_top1": 0,
+            "category_top1": 0,
+            "item_any_rate": 0.0,
+            "item_top1_rate": 0.0,
+            "category_top1_rate": 0.0
+          }
+        }
+      },
+      "multi": {
+        "n_images": 22,
+        "top1_any_hit": 0,
+        "top3_any_hit": 0,
+        "any_hit": 0,
+        "n_without_known_gt_category": 4,
+        "top1_any_rate": 0.0,
+        "top3_any_rate": 0.0,
+        "any_rate": 0.0,
+        "note": "multi 只報預測分類是否命中任一 GT 分類（GT 分類由 label_map.category_of 推得、unknown 框不計），不代表多物品逐一辨識正確率，不與 A-E+food 合併。"
+      },
+      "box_level_AE": {
+        "n_images": 113,
+        "n_gt_boxes": 114,
+        "iou_threshold": 0.5,
+        "overall": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 114,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "per_category": {
+          "meat_seafood": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 34,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "non_food": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "plant": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "processed": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "seeds_nuts": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      }
+    },
+    "whole": {
+      "mode": "whole",
+      "n_selected": 165,
+      "n_completed": 165,
+      "n_errors": 60,
+      "error_images": [
+        "A蔬菜水果類.zip:蔬果-拿掉名稱/FV001.jpg",
+        "D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/傳統厚切洋芋片_Jays Old Fashioned Kettles.jpg",
+        "E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/修護身體乳_Dove Body Love Restoring Care.jpg",
+        "A蔬菜水果類.zip:蔬果-拿掉名稱/FV002.jpg",
+        "B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/切片熟燻香腸_Holmes Smokehouse Sliced Smoked Sausage.jpg",
+        "E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/免沖洗護髮乳_Leave-In Conditioner.jpg",
+        "A蔬菜水果類.zip:蔬果-拿掉名稱/FV003.jpg",
+        "C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/全粒巴斯馬蒂米_Brown Basmati Rice.jpg",
+        "E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/勃根地紅染髮劑_Schwarzkopf Brilliance Burgundy Chic.jpg",
+        "A蔬菜水果類.zip:蔬果-拿掉名稱/FV004.jpg"
+      ],
+      "mean_seconds": 8.595,
+      "image_level_AE_food": {
+        "n_images": 143,
+        "top1_hits": 84,
+        "top1_accuracy": 0.5874,
+        "top3_hits": 87,
+        "top3_accuracy": 0.6084,
+        "any_hits": 87,
+        "any_accuracy": 0.6084,
+        "per_category": {
+          "plant": {
+            "n": 20,
+            "top1_hits": 0,
+            "top1_accuracy": 0.0,
+            "top3_hits": 0,
+            "top3_accuracy": 0.0,
+            "any_hits": 0,
+            "any_accuracy": 0.0
+          },
+          "meat_seafood": {
+            "n": 63,
+            "top1_hits": 53,
+            "top1_accuracy": 0.8413,
+            "top3_hits": 56,
+            "top3_accuracy": 0.8889,
+            "any_hits": 56,
+            "any_accuracy": 0.8889
+          },
+          "seeds_nuts": {
+            "n": 20,
+            "top1_hits": 13,
+            "top1_accuracy": 0.65,
+            "top3_hits": 13,
+            "top3_accuracy": 0.65,
+            "any_hits": 13,
+            "any_accuracy": 0.65
+          },
+          "processed": {
+            "n": 20,
+            "top1_hits": 14,
+            "top1_accuracy": 0.7,
+            "top3_hits": 14,
+            "top3_accuracy": 0.7,
+            "any_hits": 14,
+            "any_accuracy": 0.7
+          },
+          "non_food": {
+            "n": 20,
+            "top1_hits": 4,
+            "top1_accuracy": 0.2,
+            "top3_hits": 4,
+            "top3_accuracy": 0.2,
+            "any_hits": 4,
+            "any_accuracy": 0.2
+          }
+        },
+        "confusion_gt_x_pred_top1": {
+          "plant": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 1,
+            "processed": 0,
+            "non_food": 0,
+            "unknown": 19,
+            "none": 0
+          },
+          "meat_seafood": {
+            "plant": 0,
+            "meat_seafood": 53,
+            "seeds_nuts": 0,
+            "processed": 7,
+            "non_food": 0,
+            "unknown": 3,
+            "none": 0
+          },
+          "seeds_nuts": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 13,
+            "processed": 1,
+            "non_food": 0,
+            "unknown": 6,
+            "none": 0
+          },
+          "processed": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 14,
+            "non_food": 0,
+            "unknown": 6,
+            "none": 0
+          },
+          "non_food": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 0,
+            "non_food": 4,
+            "unknown": 16,
+            "none": 0
+          }
+        },
+        "item_exact_any_hits": 27,
+        "item_exact_any_rate": 0.1888,
+        "item_exact_top1_hits": 25,
+        "item_exact_top1_rate": 0.1748,
+        "item_note": "item 精確命中以 GT label_en 為準；B/C/E 組 GT 標籤為 processed fish / dry grains / non-food 等組別詞，模型幾乎不可能精確命中，解讀時以 food 組為主。",
+        "food_ham_sausage": {
+          "ham": {
+            "n": 15,
+            "item_any": 5,
+            "item_top1": 5,
+            "category_top1": 14,
+            "item_any_rate": 0.3333,
+            "item_top1_rate": 0.3333,
+            "category_top1_rate": 0.9333
+          },
+          "sausage": {
+            "n": 15,
+            "item_any": 9,
+            "item_top1": 9,
+            "category_top1": 9,
+            "item_any_rate": 0.6,
+            "item_top1_rate": 0.6,
+            "category_top1_rate": 0.6
+          }
+        }
+      },
+      "multi": {
+        "n_images": 22,
+        "top1_any_hit": 5,
+        "top3_any_hit": 5,
+        "any_hit": 5,
+        "n_without_known_gt_category": 4,
+        "top1_any_rate": 0.2778,
+        "top3_any_rate": 0.2778,
+        "any_rate": 0.2778,
+        "note": "multi 只報預測分類是否命中任一 GT 分類（GT 分類由 label_map.category_of 推得、unknown 框不計），不代表多物品逐一辨識正確率，不與 A-E+food 合併。"
+      },
+      "box_level_AE": null,
+      "box_level_note": "whole 模式為整圖分類、無框定位，不計算框級 F1。"
+    },
+    "whole-ocr": {
+      "mode": "whole-ocr",
+      "n_selected": 165,
+      "n_completed": 165,
+      "n_errors": 55,
+      "error_images": [
+        "A蔬菜水果類.zip:蔬果-拿掉名稱/FV001.jpg",
+        "E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/修護身體乳_Dove Body Love Restoring Care.jpg",
+        "A蔬菜水果類.zip:蔬果-拿掉名稱/FV002.jpg",
+        "B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/切片熟燻香腸_Holmes Smokehouse Sliced Smoked Sausage.jpg",
+        "E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/免沖洗護髮乳_Leave-In Conditioner.jpg",
+        "A蔬菜水果類.zip:蔬果-拿掉名稱/FV003.jpg",
+        "C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/全粒巴斯馬蒂米_Brown Basmati Rice.jpg",
+        "E非食品對照組.zip:E非食品對照組/E-非食品對照組_20/勃根地紅染髮劑_Schwarzkopf Brilliance Burgundy Chic.jpg",
+        "A蔬菜水果類.zip:蔬果-拿掉名稱/FV004.jpg",
+        "D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/原味紅色扭條糖_Red Vines Original Red Twists.jpg"
+      ],
+      "mean_seconds": 8.542,
+      "image_level_AE_food": {
+        "n_images": 143,
+        "top1_hits": 89,
+        "top1_accuracy": 0.6224,
+        "top3_hits": 92,
+        "top3_accuracy": 0.6434,
+        "any_hits": 92,
+        "any_accuracy": 0.6434,
+        "per_category": {
+          "plant": {
+            "n": 20,
+            "top1_hits": 0,
+            "top1_accuracy": 0.0,
+            "top3_hits": 0,
+            "top3_accuracy": 0.0,
+            "any_hits": 0,
+            "any_accuracy": 0.0
+          },
+          "meat_seafood": {
+            "n": 63,
+            "top1_hits": 54,
+            "top1_accuracy": 0.8571,
+            "top3_hits": 57,
+            "top3_accuracy": 0.9048,
+            "any_hits": 57,
+            "any_accuracy": 0.9048
+          },
+          "seeds_nuts": {
+            "n": 20,
+            "top1_hits": 15,
+            "top1_accuracy": 0.75,
+            "top3_hits": 15,
+            "top3_accuracy": 0.75,
+            "any_hits": 15,
+            "any_accuracy": 0.75
+          },
+          "processed": {
+            "n": 20,
+            "top1_hits": 16,
+            "top1_accuracy": 0.8,
+            "top3_hits": 16,
+            "top3_accuracy": 0.8,
+            "any_hits": 16,
+            "any_accuracy": 0.8
+          },
+          "non_food": {
+            "n": 20,
+            "top1_hits": 4,
+            "top1_accuracy": 0.2,
+            "top3_hits": 4,
+            "top3_accuracy": 0.2,
+            "any_hits": 4,
+            "any_accuracy": 0.2
+          }
+        },
+        "confusion_gt_x_pred_top1": {
+          "plant": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 1,
+            "processed": 0,
+            "non_food": 0,
+            "unknown": 19,
+            "none": 0
+          },
+          "meat_seafood": {
+            "plant": 0,
+            "meat_seafood": 54,
+            "seeds_nuts": 0,
+            "processed": 6,
+            "non_food": 0,
+            "unknown": 3,
+            "none": 0
+          },
+          "seeds_nuts": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 15,
+            "processed": 1,
+            "non_food": 0,
+            "unknown": 4,
+            "none": 0
+          },
+          "processed": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 1,
+            "processed": 16,
+            "non_food": 0,
+            "unknown": 3,
+            "none": 0
+          },
+          "non_food": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 0,
+            "non_food": 4,
+            "unknown": 16,
+            "none": 0
+          }
+        },
+        "item_exact_any_hits": 28,
+        "item_exact_any_rate": 0.1958,
+        "item_exact_top1_hits": 27,
+        "item_exact_top1_rate": 0.1888,
+        "item_note": "item 精確命中以 GT label_en 為準；B/C/E 組 GT 標籤為 processed fish / dry grains / non-food 等組別詞，模型幾乎不可能精確命中，解讀時以 food 組為主。",
+        "food_ham_sausage": {
+          "ham": {
+            "n": 15,
+            "item_any": 5,
+            "item_top1": 5,
+            "category_top1": 14,
+            "item_any_rate": 0.3333,
+            "item_top1_rate": 0.3333,
+            "category_top1_rate": 0.9333
+          },
+          "sausage": {
+            "n": 15,
+            "item_any": 9,
+            "item_top1": 9,
+            "category_top1": 9,
+            "item_any_rate": 0.6,
+            "item_top1_rate": 0.6,
+            "category_top1_rate": 0.6
+          }
+        }
+      },
+      "multi": {
+        "n_images": 22,
+        "top1_any_hit": 5,
+        "top3_any_hit": 5,
+        "any_hit": 5,
+        "n_without_known_gt_category": 4,
+        "top1_any_rate": 0.2778,
+        "top3_any_rate": 0.2778,
+        "any_rate": 0.2778,
+        "note": "multi 只報預測分類是否命中任一 GT 分類（GT 分類由 label_map.category_of 推得、unknown 框不計），不代表多物品逐一辨識正確率，不與 A-E+food 合併。"
+      },
+      "box_level_AE": null,
+      "box_level_note": "whole 模式為整圖分類、無框定位，不計算框級 F1。",
+      "ocr_note": "OCR 文字取自 results/ocr_predictions_real.csv 既有快取，未重跑 OCR；耗時不含 OCR。"
+    }
+  },
+  "modes": {
+    "detector-only": {
+      "mode": "detector-only",
+      "n_selected": 165,
+      "n_completed": 165,
+      "n_errors": 0,
+      "error_images": [],
+      "mean_seconds": 0.551,
+      "image_level_AE_food": {
+        "n_images": 143,
+        "top1_hits": 40,
+        "top1_accuracy": 0.2797,
+        "top3_hits": 49,
+        "top3_accuracy": 0.3427,
+        "any_hits": 49,
+        "any_accuracy": 0.3427,
+        "per_category": {
+          "plant": {
+            "n": 20,
+            "top1_hits": 4,
+            "top1_accuracy": 0.2,
+            "top3_hits": 4,
+            "top3_accuracy": 0.2,
+            "any_hits": 4,
+            "any_accuracy": 0.2
+          },
+          "meat_seafood": {
+            "n": 63,
+            "top1_hits": 19,
+            "top1_accuracy": 0.3016,
+            "top3_hits": 24,
+            "top3_accuracy": 0.381,
+            "any_hits": 24,
+            "any_accuracy": 0.381
+          },
+          "seeds_nuts": {
+            "n": 20,
+            "top1_hits": 1,
+            "top1_accuracy": 0.05,
+            "top3_hits": 2,
+            "top3_accuracy": 0.1,
+            "any_hits": 2,
+            "any_accuracy": 0.1
+          },
+          "processed": {
+            "n": 20,
+            "top1_hits": 3,
+            "top1_accuracy": 0.15,
+            "top3_hits": 4,
+            "top3_accuracy": 0.2,
+            "any_hits": 4,
+            "any_accuracy": 0.2
+          },
+          "non_food": {
+            "n": 20,
+            "top1_hits": 13,
+            "top1_accuracy": 0.65,
+            "top3_hits": 15,
+            "top3_accuracy": 0.75,
+            "any_hits": 15,
+            "any_accuracy": 0.75
+          }
+        },
+        "confusion_gt_x_pred_top1": {
+          "plant": {
+            "plant": 4,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 0,
+            "non_food": 0,
+            "unknown": 0,
+            "none": 16
+          },
+          "meat_seafood": {
+            "plant": 9,
+            "meat_seafood": 19,
+            "seeds_nuts": 1,
+            "processed": 1,
+            "non_food": 8,
+            "unknown": 0,
+            "none": 25
+          },
+          "seeds_nuts": {
+            "plant": 8,
+            "meat_seafood": 5,
+            "seeds_nuts": 1,
+            "processed": 0,
+            "non_food": 2,
+            "unknown": 0,
+            "none": 4
+          },
+          "processed": {
+            "plant": 7,
+            "meat_seafood": 3,
+            "seeds_nuts": 0,
+            "processed": 3,
+            "non_food": 3,
+            "unknown": 0,
+            "none": 4
+          },
+          "non_food": {
+            "plant": 0,
+            "meat_seafood": 2,
+            "seeds_nuts": 0,
+            "processed": 1,
+            "non_food": 13,
+            "unknown": 0,
+            "none": 4
+          }
+        },
+        "item_exact_any_hits": 5,
+        "item_exact_any_rate": 0.035,
+        "item_exact_top1_hits": 5,
+        "item_exact_top1_rate": 0.035,
+        "item_note": "item 精確命中以 GT label_en 為準；B/C/E 組 GT 標籤為 processed fish / dry grains / non-food 等組別詞，模型幾乎不可能精確命中，解讀時以 food 組為主。",
+        "food_ham_sausage": {
+          "ham": {
+            "n": 15,
+            "item_any": 0,
+            "item_top1": 0,
+            "category_top1": 4,
+            "item_any_rate": 0.0,
+            "item_top1_rate": 0.0,
+            "category_top1_rate": 0.2667
+          },
+          "sausage": {
+            "n": 15,
+            "item_any": 1,
+            "item_top1": 1,
+            "category_top1": 4,
+            "item_any_rate": 0.0667,
+            "item_top1_rate": 0.0667,
+            "category_top1_rate": 0.2667
+          }
+        }
+      },
+      "multi": {
+        "n_images": 22,
+        "top1_any_hit": 11,
+        "top3_any_hit": 14,
+        "any_hit": 15,
+        "n_without_known_gt_category": 4,
+        "top1_any_rate": 0.6111,
+        "top3_any_rate": 0.7778,
+        "any_rate": 0.8333,
+        "note": "multi 只報預測分類是否命中任一 GT 分類（GT 分類由 label_map.category_of 推得、unknown 框不計），不代表多物品逐一辨識正確率，不與 A-E+food 合併。"
+      },
+      "box_level_AE": {
+        "n_images": 113,
+        "n_gt_boxes": 114,
+        "iou_threshold": 0.5,
+        "overall": {
+          "tp": 18,
+          "fp": 108,
+          "fn": 96,
+          "precision": 0.1429,
+          "recall": 0.1579,
+          "f1": 0.15
+        },
+        "per_category": {
+          "meat_seafood": {
+            "tp": 1,
+            "fp": 35,
+            "fn": 33,
+            "precision": 0.0278,
+            "recall": 0.0294,
+            "f1": 0.0286
+          },
+          "non_food": {
+            "tp": 13,
+            "fp": 26,
+            "fn": 7,
+            "precision": 0.3333,
+            "recall": 0.65,
+            "f1": 0.4407
+          },
+          "plant": {
+            "tp": 4,
+            "fp": 34,
+            "fn": 16,
+            "precision": 0.1053,
+            "recall": 0.2,
+            "f1": 0.1379
+          },
+          "processed": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "seeds_nuts": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      }
+    },
+    "coarse": {
+      "mode": "coarse",
+      "n_selected": 165,
+      "n_completed": 165,
+      "n_errors": 0,
+      "error_images": [],
+      "mean_seconds": 0.535,
+      "image_level_AE_food": {
+        "n_images": 143,
+        "top1_hits": 0,
+        "top1_accuracy": 0.0,
+        "top3_hits": 0,
+        "top3_accuracy": 0.0,
+        "any_hits": 0,
+        "any_accuracy": 0.0,
+        "per_category": {
+          "plant": {
+            "n": 20,
+            "top1_hits": 0,
+            "top1_accuracy": 0.0,
+            "top3_hits": 0,
+            "top3_accuracy": 0.0,
+            "any_hits": 0,
+            "any_accuracy": 0.0
+          },
+          "meat_seafood": {
+            "n": 63,
+            "top1_hits": 0,
+            "top1_accuracy": 0.0,
+            "top3_hits": 0,
+            "top3_accuracy": 0.0,
+            "any_hits": 0,
+            "any_accuracy": 0.0
+          },
+          "seeds_nuts": {
+            "n": 20,
+            "top1_hits": 0,
+            "top1_accuracy": 0.0,
+            "top3_hits": 0,
+            "top3_accuracy": 0.0,
+            "any_hits": 0,
+            "any_accuracy": 0.0
+          },
+          "processed": {
+            "n": 20,
+            "top1_hits": 0,
+            "top1_accuracy": 0.0,
+            "top3_hits": 0,
+            "top3_accuracy": 0.0,
+            "any_hits": 0,
+            "any_accuracy": 0.0
+          },
+          "non_food": {
+            "n": 20,
+            "top1_hits": 0,
+            "top1_accuracy": 0.0,
+            "top3_hits": 0,
+            "top3_accuracy": 0.0,
+            "any_hits": 0,
+            "any_accuracy": 0.0
+          }
+        },
+        "confusion_gt_x_pred_top1": {
+          "plant": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 0,
+            "non_food": 0,
+            "unknown": 0,
+            "none": 20
+          },
+          "meat_seafood": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 3,
+            "non_food": 0,
+            "unknown": 0,
+            "none": 60
+          },
+          "seeds_nuts": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 0,
+            "non_food": 0,
+            "unknown": 0,
+            "none": 20
+          },
+          "processed": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 0,
+            "non_food": 0,
+            "unknown": 0,
+            "none": 20
+          },
+          "non_food": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 1,
+            "non_food": 0,
+            "unknown": 0,
+            "none": 19
+          }
+        },
+        "item_exact_any_hits": 0,
+        "item_exact_any_rate": 0.0,
+        "item_exact_top1_hits": 0,
+        "item_exact_top1_rate": 0.0,
+        "item_note": "item 精確命中以 GT label_en 為準；B/C/E 組 GT 標籤為 processed fish / dry grains / non-food 等組別詞，模型幾乎不可能精確命中，解讀時以 food 組為主。",
+        "food_ham_sausage": {
+          "ham": {
+            "n": 15,
+            "item_any": 0,
+            "item_top1": 0,
+            "category_top1": 0,
+            "item_any_rate": 0.0,
+            "item_top1_rate": 0.0,
+            "category_top1_rate": 0.0
+          },
+          "sausage": {
+            "n": 15,
+            "item_any": 0,
+            "item_top1": 0,
+            "category_top1": 0,
+            "item_any_rate": 0.0,
+            "item_top1_rate": 0.0,
+            "category_top1_rate": 0.0
+          }
+        }
+      },
+      "multi": {
+        "n_images": 22,
+        "top1_any_hit": 0,
+        "top3_any_hit": 0,
+        "any_hit": 0,
+        "n_without_known_gt_category": 4,
+        "top1_any_rate": 0.0,
+        "top3_any_rate": 0.0,
+        "any_rate": 0.0,
+        "note": "multi 只報預測分類是否命中任一 GT 分類（GT 分類由 label_map.category_of 推得、unknown 框不計），不代表多物品逐一辨識正確率，不與 A-E+food 合併。"
+      },
+      "box_level_AE": {
+        "n_images": 113,
+        "n_gt_boxes": 114,
+        "iou_threshold": 0.5,
+        "overall": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 114,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "per_category": {
+          "meat_seafood": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 34,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "non_food": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "plant": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "processed": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "seeds_nuts": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      }
+    },
+    "whole": {
+      "mode": "whole",
+      "n_selected": 165,
+      "n_completed": 165,
+      "n_errors": 22,
+      "error_images": [
+        "D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/傳統厚切洋芋片_Jays Old Fashioned Kettles.jpg",
+        "B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/切片熟燻香腸_Holmes Smokehouse Sliced Smoked Sausage.jpg",
+        "C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/全粒巴斯馬蒂米_Brown Basmati Rice.jpg",
+        "B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/原味夏季香腸_Old Wisconsin Original Summer Sausage.jpg",
+        "D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/原味紅色扭條糖_Red Vines Original Red Twists.jpg",
+        "D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/墨西哥奶油酥餅_Siete Mexican Shortbread Cookies.jpg",
+        "C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/巴斯馬蒂米_Monoprix Basmati Rice.jpg",
+        "C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/巴斯馬蒂糙米_Wholegrain Basmati Rice.jpg",
+        "C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/有機加州開心果_Radha Govind Organic California Pistachios.jpg",
+        "D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/玉米片_Juantonio Tortilla Chips.jpg"
+      ],
+      "mean_seconds": 8.595,
+      "image_level_AE_food": {
+        "n_images": 143,
+        "top1_hits": 120,
+        "top1_accuracy": 0.8392,
+        "top3_hits": 123,
+        "top3_accuracy": 0.8601,
+        "any_hits": 123,
+        "any_accuracy": 0.8601,
+        "per_category": {
+          "plant": {
+            "n": 20,
+            "top1_hits": 19,
+            "top1_accuracy": 0.95,
+            "top3_hits": 19,
+            "top3_accuracy": 0.95,
+            "any_hits": 19,
+            "any_accuracy": 0.95
+          },
+          "meat_seafood": {
+            "n": 63,
+            "top1_hits": 53,
+            "top1_accuracy": 0.8413,
+            "top3_hits": 56,
+            "top3_accuracy": 0.8889,
+            "any_hits": 56,
+            "any_accuracy": 0.8889
+          },
+          "seeds_nuts": {
+            "n": 20,
+            "top1_hits": 13,
+            "top1_accuracy": 0.65,
+            "top3_hits": 13,
+            "top3_accuracy": 0.65,
+            "any_hits": 13,
+            "any_accuracy": 0.65
+          },
+          "processed": {
+            "n": 20,
+            "top1_hits": 15,
+            "top1_accuracy": 0.75,
+            "top3_hits": 15,
+            "top3_accuracy": 0.75,
+            "any_hits": 15,
+            "any_accuracy": 0.75
+          },
+          "non_food": {
+            "n": 20,
+            "top1_hits": 20,
+            "top1_accuracy": 1.0,
+            "top3_hits": 20,
+            "top3_accuracy": 1.0,
+            "any_hits": 20,
+            "any_accuracy": 1.0
+          }
+        },
+        "confusion_gt_x_pred_top1": {
+          "plant": {
+            "plant": 19,
+            "meat_seafood": 0,
+            "seeds_nuts": 1,
+            "processed": 0,
+            "non_food": 0,
+            "unknown": 0,
+            "none": 0
+          },
+          "meat_seafood": {
+            "plant": 0,
+            "meat_seafood": 53,
+            "seeds_nuts": 0,
+            "processed": 7,
+            "non_food": 0,
+            "unknown": 3,
+            "none": 0
+          },
+          "seeds_nuts": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 13,
+            "processed": 1,
+            "non_food": 0,
+            "unknown": 6,
+            "none": 0
+          },
+          "processed": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 15,
+            "non_food": 0,
+            "unknown": 5,
+            "none": 0
+          },
+          "non_food": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 0,
+            "non_food": 20,
+            "unknown": 0,
+            "none": 0
+          }
+        },
+        "item_exact_any_hits": 45,
+        "item_exact_any_rate": 0.3147,
+        "item_exact_top1_hits": 43,
+        "item_exact_top1_rate": 0.3007,
+        "item_note": "item 精確命中以 GT label_en 為準；B/C/E 組 GT 標籤為 processed fish / dry grains / non-food 等組別詞，模型幾乎不可能精確命中，解讀時以 food 組為主。",
+        "food_ham_sausage": {
+          "ham": {
+            "n": 15,
+            "item_any": 5,
+            "item_top1": 5,
+            "category_top1": 14,
+            "item_any_rate": 0.3333,
+            "item_top1_rate": 0.3333,
+            "category_top1_rate": 0.9333
+          },
+          "sausage": {
+            "n": 15,
+            "item_any": 9,
+            "item_top1": 9,
+            "category_top1": 9,
+            "item_any_rate": 0.6,
+            "item_top1_rate": 0.6,
+            "category_top1_rate": 0.6
+          }
+        }
+      },
+      "multi": {
+        "n_images": 22,
+        "top1_any_hit": 7,
+        "top3_any_hit": 7,
+        "any_hit": 7,
+        "n_without_known_gt_category": 4,
+        "top1_any_rate": 0.3889,
+        "top3_any_rate": 0.3889,
+        "any_rate": 0.3889,
+        "note": "multi 只報預測分類是否命中任一 GT 分類（GT 分類由 label_map.category_of 推得、unknown 框不計），不代表多物品逐一辨識正確率，不與 A-E+food 合併。"
+      },
+      "box_level_AE": null,
+      "box_level_note": "whole 模式為整圖分類、無框定位，不計算框級 F1。"
+    },
+    "whole-ocr": {
+      "mode": "whole-ocr",
+      "n_selected": 165,
+      "n_completed": 165,
+      "n_errors": 16,
+      "error_images": [
+        "B肉類、海鮮加工食品.zip:B/B肉類、海鮮加工食品_33/切片熟燻香腸_Holmes Smokehouse Sliced Smoked Sausage.jpg",
+        "C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/全粒巴斯馬蒂米_Brown Basmati Rice.jpg",
+        "D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/原味紅色扭條糖_Red Vines Original Red Twists.jpg",
+        "C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/巴斯馬蒂米_Monoprix Basmati Rice.jpg",
+        "C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/巴斯馬蒂糙米_Wholegrain Basmati Rice.jpg",
+        "C種子堅果農產品.zip:C種子堅果農產品/C種子堅果農產品_20/有機生開心果_Food to Live Organic Raw Pistachios.jpg",
+        "標註多物品.zip:01_已統一標註_多物品/images/pinzhen_photo8.jpg",
+        "D一般加工食品.zip:D一般加工食品/D-一般加工食品_35/草莓柑橘風味飲料_Hawaiian Punch Strawberry Citrus.jpg",
+        "標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo1.jpg",
+        "標註多物品.zip:01_已統一標註_多物品/images/tingyu_photo3.jpg"
+      ],
+      "mean_seconds": 8.542,
+      "image_level_AE_food": {
+        "n_images": 143,
+        "top1_hits": 125,
+        "top1_accuracy": 0.8741,
+        "top3_hits": 129,
+        "top3_accuracy": 0.9021,
+        "any_hits": 129,
+        "any_accuracy": 0.9021,
+        "per_category": {
+          "plant": {
+            "n": 20,
+            "top1_hits": 19,
+            "top1_accuracy": 0.95,
+            "top3_hits": 19,
+            "top3_accuracy": 0.95,
+            "any_hits": 19,
+            "any_accuracy": 0.95
+          },
+          "meat_seafood": {
+            "n": 63,
+            "top1_hits": 54,
+            "top1_accuracy": 0.8571,
+            "top3_hits": 58,
+            "top3_accuracy": 0.9206,
+            "any_hits": 58,
+            "any_accuracy": 0.9206
+          },
+          "seeds_nuts": {
+            "n": 20,
+            "top1_hits": 15,
+            "top1_accuracy": 0.75,
+            "top3_hits": 15,
+            "top3_accuracy": 0.75,
+            "any_hits": 15,
+            "any_accuracy": 0.75
+          },
+          "processed": {
+            "n": 20,
+            "top1_hits": 17,
+            "top1_accuracy": 0.85,
+            "top3_hits": 17,
+            "top3_accuracy": 0.85,
+            "any_hits": 17,
+            "any_accuracy": 0.85
+          },
+          "non_food": {
+            "n": 20,
+            "top1_hits": 20,
+            "top1_accuracy": 1.0,
+            "top3_hits": 20,
+            "top3_accuracy": 1.0,
+            "any_hits": 20,
+            "any_accuracy": 1.0
+          }
+        },
+        "confusion_gt_x_pred_top1": {
+          "plant": {
+            "plant": 19,
+            "meat_seafood": 0,
+            "seeds_nuts": 1,
+            "processed": 0,
+            "non_food": 0,
+            "unknown": 0,
+            "none": 0
+          },
+          "meat_seafood": {
+            "plant": 0,
+            "meat_seafood": 54,
+            "seeds_nuts": 0,
+            "processed": 7,
+            "non_food": 0,
+            "unknown": 2,
+            "none": 0
+          },
+          "seeds_nuts": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 15,
+            "processed": 1,
+            "non_food": 0,
+            "unknown": 4,
+            "none": 0
+          },
+          "processed": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 1,
+            "processed": 17,
+            "non_food": 0,
+            "unknown": 2,
+            "none": 0
+          },
+          "non_food": {
+            "plant": 0,
+            "meat_seafood": 0,
+            "seeds_nuts": 0,
+            "processed": 0,
+            "non_food": 20,
+            "unknown": 0,
+            "none": 0
+          }
+        },
+        "item_exact_any_hits": 46,
+        "item_exact_any_rate": 0.3217,
+        "item_exact_top1_hits": 45,
+        "item_exact_top1_rate": 0.3147,
+        "item_note": "item 精確命中以 GT label_en 為準；B/C/E 組 GT 標籤為 processed fish / dry grains / non-food 等組別詞，模型幾乎不可能精確命中，解讀時以 food 組為主。",
+        "food_ham_sausage": {
+          "ham": {
+            "n": 15,
+            "item_any": 5,
+            "item_top1": 5,
+            "category_top1": 14,
+            "item_any_rate": 0.3333,
+            "item_top1_rate": 0.3333,
+            "category_top1_rate": 0.9333
+          },
+          "sausage": {
+            "n": 15,
+            "item_any": 9,
+            "item_top1": 9,
+            "category_top1": 9,
+            "item_any_rate": 0.6,
+            "item_top1_rate": 0.6,
+            "category_top1_rate": 0.6
+          }
+        }
+      },
+      "multi": {
+        "n_images": 22,
+        "top1_any_hit": 7,
+        "top3_any_hit": 7,
+        "any_hit": 7,
+        "n_without_known_gt_category": 4,
+        "top1_any_rate": 0.3889,
+        "top3_any_rate": 0.3889,
+        "any_rate": 0.3889,
+        "note": "multi 只報預測分類是否命中任一 GT 分類（GT 分類由 label_map.category_of 推得、unknown 框不計），不代表多物品逐一辨識正確率，不與 A-E+food 合併。"
+      },
+      "box_level_AE": null,
+      "box_level_note": "whole 模式為整圖分類、無框定位，不計算框級 F1。",
+      "ocr_note": "OCR 文字取自 results/ocr_predictions_real.csv 既有快取，未重跑 OCR；耗時不含 OCR。"
+    }
+  },
+  "parser_recompute": {
+    "whole": {
+      "outcomes": {
+        "parsed": 143,
+        "degenerate": 17,
+        "parse_failed": 5
+      },
+      "outcomes_by_group": {
+        "A_plant": {
+          "parsed": 20
+        },
+        "B_meat_seafood": {
+          "parsed": 31,
+          "degenerate": 2
+        },
+        "C_seeds_nuts": {
+          "parsed": 14,
+          "parse_failed": 3,
+          "degenerate": 3
+        },
+        "D_processed": {
+          "degenerate": 5,
+          "parsed": 15
+        },
+        "E_nonfood": {
+          "parsed": 20
+        },
+        "food_ham_sausage": {
+          "parsed": 29,
+          "parse_failed": 1
+        },
+        "multi": {
+          "parsed": 14,
+          "parse_failed": 1,
+          "degenerate": 7
+        }
+      }
+    },
+    "whole-ocr": {
+      "outcomes": {
+        "parsed": 143,
+        "degenerate_ocr_fallback": 6,
+        "degenerate": 11,
+        "parse_failed": 5
+      },
+      "outcomes_by_group": {
+        "A_plant": {
+          "parsed": 20
+        },
+        "B_meat_seafood": {
+          "parsed": 31,
+          "degenerate": 1,
+          "degenerate_ocr_fallback": 1
+        },
+        "C_seeds_nuts": {
+          "parsed": 14,
+          "parse_failed": 3,
+          "degenerate_ocr_fallback": 2,
+          "degenerate": 1
+        },
+        "D_processed": {
+          "degenerate_ocr_fallback": 3,
+          "parsed": 15,
+          "degenerate": 2
+        },
+        "E_nonfood": {
+          "parsed": 20
+        },
+        "food_ham_sausage": {
+          "parsed": 29,
+          "parse_failed": 1
+        },
+        "multi": {
+          "parsed": 14,
+          "parse_failed": 1,
+          "degenerate": 7
+        }
+      }
+    }
+  }
+}
